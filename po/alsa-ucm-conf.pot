@@ -1,0 +1,3252 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: alsa-ucm-conf\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ucm2/USB-Audio/Common/HeadphonesOnly.conf:1
+msgid "${CardName}"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i-HiFi.conf:94
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i-gen4-HiFi.conf:40
+msgid "${var:Capture1Name}"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i-HiFi.conf:110
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i-gen4-HiFi.conf:56
+msgid "${var:Capture2Name}"
+msgstr ""
+
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:274
+msgid "${var:HeadphonesName}"
+msgstr ""
+
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:398
+msgid "${var:HeadsetName}"
+msgstr ""
+
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:323
+msgid "${var:Line1Name}"
+msgstr ""
+
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:348
+msgid "${var:Mic1Name}"
+msgstr ""
+
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:373
+msgid "${var:Mic2Name}"
+msgstr ""
+
+#: ucm2/USB-Audio/GoXLR/GoXLR.conf:31
+msgid "${var:Model} USB"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i-HiFi.conf:41
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i-gen4-HiFi.conf:31
+msgid "${var:Playback1Name}"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i-HiFi.conf:75
+msgid "${var:Playback2Name}"
+msgstr ""
+
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:299
+msgid "${var:SpdifName}"
+msgstr ""
+
+#: ucm2/HDA/HiFi-mic.conf:152
+#: ucm2/HDA/HiFi-mic.conf:197
+msgid "${var:__Comment}"
+msgstr ""
+
+#: ucm2/USB-Audio/Roland/Quad-Capture-HiFi.conf:89
+msgid "1-2 (1L+2R)"
+msgstr ""
+
+#: ucm2/USB-Audio/Roland/Quad-Capture-HiFi.conf:52
+msgid "1-2 (Main)"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i.conf:10
+msgid "1st"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i.conf:4
+msgid "2i2"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i.conf:36
+msgid "2i4"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20.conf:106
+msgid "2nd"
+msgstr ""
+
+#: ucm2/USB-Audio/Roland/Quad-Capture-HiFi.conf:33
+#: ucm2/USB-Audio/Roland/Quad-Capture-HiFi.conf:71
+msgid "3-4 (Coaxial)"
+msgstr ""
+
+#: ucm2/USB-Audio/Sony/DualSense-PS5-HiFi.conf:73
+msgid "3.5mm Headphones"
+msgstr ""
+
+#: ucm2/OMAP/abe-twl6040/Pandaboard/FMAnalog.conf:27
+#: ucm2/OMAP/abe-twl6040/Pandaboard/HiFi.conf:36
+#: ucm2/OMAP/abe-twl6040/Pandaboard/HiFiLP.conf:28
+#: ucm2/OMAP/abe-twl6040/Pandaboard/Record.conf:29
+#: ucm2/OMAP/abe-twl6040/Pandaboard/Voice.conf:28
+#: ucm2/OMAP/abe-twl6040/Pandaboard/VoiceCall.conf:41
+#: ucm2/Tegra/alc5632/HiFi.conf:15
+#: ucm2/Tegra/alc5632/Record.conf:23
+msgid "3.5mm Headset"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20.conf:129
+msgid "3rd"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20.conf:142
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i.conf:66
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i.conf:81
+msgid "4th"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20-HiFi.conf:524
+#: ucm2/USB-Audio/RME/Fireface-UCX-HiFi.conf:579
+#: ucm2/USB-Audio/RME/Fireface-UCX-II-HiFi.conf:608
+msgid "ADAT Optical Input"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20-HiFi.conf:455
+#: ucm2/USB-Audio/RME/Fireface-UCX-HiFi.conf:546
+#: ucm2/USB-Audio/RME/Fireface-UCX-II-HiFi.conf:556
+msgid "ADAT Optical Output"
+msgstr ""
+
+#: ucm2/USB-Audio/RME/Fireface-UCX-II-HiFi.conf:516
+msgid "AES3 (S/PDIF) Coax Input"
+msgstr ""
+
+#: ucm2/USB-Audio/RME/Fireface-UCX-II-HiFi.conf:472
+msgid "AES3 (S/PDIF) Coax Output"
+msgstr ""
+
+#: ucm2/USB-Audio/RME/Fireface-UCX-II-HiFi.conf:589
+msgid "AES3 (S/PDIF) XLR Input"
+msgstr ""
+
+#: ucm2/USB-Audio/RME/Fireface-UCX-II-HiFi.conf:537
+msgid "AES3 XLR Ouptut"
+msgstr ""
+
+#: ucm2/MediaTek/mtk-rt5650/mtk-rt5650.conf:1
+#: ucm2/conf.d/mtk-rt5650/mtk-rt5650.conf:1
+msgid "ALC5650 sound card on MediaTek SoC"
+msgstr ""
+
+#: ucm2/USB-Audio/AllenAndHeath/Zedi10.conf:1
+msgid "Allen & Heath Zedi10 Recording Mode"
+msgstr ""
+
+#: ucm2/Qualcomm/qcs8300/arduino-monza/HiFi.conf:18
+msgid "Analog Line Output"
+msgstr ""
+
+#: ucm2/Amlogic/p241/p241-HiFi.conf:2
+msgid "Analog Lineout"
+msgstr ""
+
+#: ucm2/Intel/sof-essx8336/HiFi.conf:19
+msgid "Analog Microphone"
+msgstr ""
+
+#: ucm2/USB-Audio/Audient/Audient-EVO4-0006.conf:4
+msgid "Analog Stereo Output + Inputs"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/M2.conf:4
+#: ucm2/USB-Audio/MOTU/M4.conf:4
+#: ucm2/USB-Audio/MOTU/M6.conf:4
+msgid "Analog Stereo Outputs + Inputs"
+msgstr ""
+
+#: ucm2/MediaTek/mt8365-evk/HiFi.conf:71
+#: ucm2/MediaTek/mt8366-evk/HiFi.conf:72
+#: ucm2/MediaTek/mt8370-evk/HiFi.conf:118
+#: ucm2/MediaTek/mt8390-evk/HiFi.conf:118
+#: ucm2/MediaTek/mt8391-evk/HiFi.conf:95
+#: ucm2/MediaTek/mt8395-evk/HiFi.conf:127
+msgid "Analog microphone"
+msgstr ""
+
+#: ucm2/USB-Audio/Arturia/Minifuse-12.conf:1
+msgid "Arturia Minifuse 1/2"
+msgstr ""
+
+#: ucm2/USB-Audio/Arturia/Minifuse-4.conf:1
+msgid "Arturia Minifuse 4"
+msgstr ""
+
+#: ucm2/USB-Audio/Audient/Audient-EVO4-0006.conf:1
+msgid "Audient EVO4"
+msgstr ""
+
+#: ucm2/USB-Audio/Audient/Audient-iD14-0008.conf:1
+msgid "Audient iD14 MK2 USB-Audio"
+msgstr ""
+
+#: ucm2/USB-Audio/Audient/Audient-iD14-0002.conf:3
+msgid "Audient iD14 USB-Audio"
+msgstr ""
+
+#: ucm2/USB-Audio/Audient/Audient-iD4-0003.conf:1
+#: ucm2/USB-Audio/Audient/Audient-iD4-0009.conf:1
+msgid "Audient iD4 USB-Audio"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Vocaster-One-HiFi.conf:143
+#: ucm2/USB-Audio/Focusrite/Vocaster-Two-HiFi.conf:185
+msgid "Aux"
+msgstr ""
+
+#: ucm2/USB-Audio/BOSS/Katana.conf:1
+msgid "BOSS Katana USB-Audio"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44-HiFi.conf:192
+msgid "Back 5"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44-HiFi.conf:260
+msgid "Back 5 & 6"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44-HiFi.conf:208
+msgid "Back 6"
+msgstr ""
+
+#: ucm2/Qualcomm/sm8650/QRD/HiFi.conf:86
+msgid "Back Microphone"
+msgstr ""
+
+#: ucm2/USB-Audio/Beacn/Beacn-Mic.conf:1
+msgid "Beacn Mic USB"
+msgstr ""
+
+#: ucm2/USB-Audio/Beacn/Beacn-Studio.conf:19
+msgid "Beacn Studio"
+msgstr ""
+
+#: ucm2/USB-Audio/Beacn/Beacn-Studio.conf:38
+msgid "Beacn Studio Link"
+msgstr ""
+
+#: ucm2/USB-Audio/Beacn/Beacn-Studio.conf:4
+msgid "Beacn Studio USB"
+msgstr ""
+
+#: ucm2/USB-Audio/Beacn/Beacn-Studio.conf:24
+msgid "Beacn Studio with Link"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/Flow8-Recording.conf:1
+msgid "Behringer Flow8 Recording Mode"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/Flow8-Streaming.conf:1
+msgid "Behringer Flow8 Streaming Mode"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/ULM200D.conf:1
+msgid "Behringer ULM200D"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/UMC202HD.conf:1
+msgid "Behringer UMC202HD"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/UMC204HD.conf:1
+msgid "Behringer UMC204HD"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/UMC404HD.conf:1
+msgid "Behringer UMC404HD"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Vocaster-Two-HiFi.conf:203
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture.conf:131
+msgid "Bluetooth"
+msgstr ""
+
+#: ucm2/Qualcomm/sm8550/HDK/HiFi.conf:85
+#: ucm2/Qualcomm/sm8650/QRD/HiFi.conf:51
+msgid "Bottom Microphone"
+msgstr ""
+
+#: ucm2/USB-Audio/Roland/BridgeCast.conf:4
+#: ucm2/USB-Audio/Roland/BridgeCastXV2.conf:4
+msgid "BridgeCast MultiChannel"
+msgstr ""
+
+#: ucm2/USB-Audio/Roland/BridgeCastV2.conf:4
+msgid "BridgeCast V2 MultiChannel"
+msgstr ""
+
+#: ucm2/USB-Audio/Dell/Desktop-Front-Speaker-Headset.conf:2
+msgid "Built-in Speaker"
+msgstr ""
+
+#: ucm2/OMAP/abe-twl6040/Pandaboard/Pandaboard.conf:40
+#: ucm2/OMAP/abe-twl6040/SDP4430/SDP4430.conf:40
+msgid "Capture FM Analog Radio"
+msgstr ""
+
+#: ucm2/OMAP/abe-twl6040/Pandaboard/Pandaboard.conf:30
+#: ucm2/OMAP/abe-twl6040/Pandaboard/Pandaboard.conf:35
+#: ucm2/OMAP/abe-twl6040/SDP4430/SDP4430.conf:30
+#: ucm2/OMAP/abe-twl6040/SDP4430/SDP4430.conf:35
+msgid "Capture and Playback in Voice quality"
+msgstr ""
+
+#: ucm2/USB-Audio/GoXLR/GoXLR-HiFi.conf:107
+#: ucm2/USB-Audio/RODE/RODECaster-Duo-Multitrack-Playback.conf:46
+#: ucm2/USB-Audio/RODE/RODECaster-Duo.conf:26
+#: ucm2/USB-Audio/RODE/RODECaster-Duo.conf:117
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture.conf:207
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Playback.conf:46
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II.conf:27
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II.conf:135
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II.conf:165
+#: ucm2/USB-Audio/Roland/BridgeCastXV2-Hifi.conf:45
+#: ucm2/USB-Audio/Sony/Inzone-H9-H7-HiFi.conf:2
+#: ucm2/USB-Audio/Teufel/CAGE-PRO-HiFi.conf:5
+msgid "Chat"
+msgstr ""
+
+#: ucm2/USB-Audio/Roland/BridgeCast-Hifi.conf:37
+#: ucm2/USB-Audio/Roland/BridgeCastV2-Hifi.conf:43
+msgid "Chat L/R"
+msgstr ""
+
+#: ucm2/USB-Audio/GoXLR/GoXLR-HiFi.conf:161
+msgid "Chat Mic"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture.conf:63
+msgid "Combo 1"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture.conf:80
+msgid "Combo 2"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture.conf:97
+msgid "Combo 3"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture.conf:114
+msgid "Combo 4"
+msgstr ""
+
+#: ucm2/USB-Audio/Creative/SoundBlaster-G8.conf:1
+msgid "Creative Sound Blaster G8"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44C-HiFi.conf:53
+msgid "DAW Mix 1"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44C-HiFi.conf:71
+msgid "DAW Mix 2"
+msgstr ""
+
+#: ucm2/USB-Audio/BOSS/Katana-HiFi.conf:85
+msgid "DI Capture"
+msgstr ""
+
+#: ucm2/USB-Audio/Audient/Audient-iD4-HiFi-0003.conf:42
+msgid "DI Input"
+msgstr ""
+
+#: ucm2/USB-Audio/BOSS/Katana-HiFi.conf:49
+msgid "DI Playback"
+msgstr ""
+
+#: ucm2/MediaTek/mt8370-evk/HiFi.conf:34
+#: ucm2/MediaTek/mt8390-evk/HiFi.conf:34
+#: ucm2/MediaTek/mt8391-evk/HiFi.conf:8
+#: ucm2/MediaTek/mt8395-evk/HiFi.conf:34
+msgid "DP output"
+msgstr ""
+
+#: ucm2/USB-Audio/NativeInstruments/Traktor-Kontrol-Z1.conf:4
+#: ucm2/USB-Audio/Sony/DualSense-PS5.conf:9
+msgid "Default"
+msgstr ""
+
+#: ucm2/USB-Audio/Arturia/Minifuse-12.conf:4
+#: ucm2/USB-Audio/Arturia/Minifuse-4.conf:4
+#: ucm2/USB-Audio/Audient/Audient-iD4-0003.conf:4
+#: ucm2/USB-Audio/Audient/Audient-iD4-0009.conf:4
+#: ucm2/USB-Audio/Beacn/Beacn-Mic.conf:4
+#: ucm2/USB-Audio/Gigabyte/Aorus-Master-Main-Audio.conf:4
+#: ucm2/USB-Audio/GoXLR/GoXLR.conf:34
+#: ucm2/USB-Audio/Rane/SL-1.conf:4
+#: ucm2/USB-Audio/Realtek/ALC1220-VB-Desktop.conf:4
+#: ucm2/USB-Audio/TASCAM/Model12.conf:4
+msgid "Default Alsa Profile"
+msgstr ""
+
+#: ucm2/USB-Audio/Digidesign/Digidesign-Mbox-3.conf:1
+msgid "Digidesign Mbox 3"
+msgstr ""
+
+#: ucm2/AMD/acp3x-es83xx/HiFi.conf:13
+#: ucm2/HDA/HiFi-acp.conf:2
+#: ucm2/Intel/avs/avs_dmic/DMIC-2ch-HiFi.conf:2
+#: ucm2/Intel/avs/avs_dmic/DMIC-4ch-HiFi.conf:2
+#: ucm2/Intel/avs/avs_rt5514/Google-Eve-1.0-HiFi.conf:2
+#: ucm2/Intel/broxton-rt298/HiFi.conf:59
+#: ucm2/Intel/hda-dsp/HiFi.conf:79
+#: ucm2/Intel/sof-ehl-rt5660/HiFi.conf:50
+#: ucm2/Intel/sof-essx8336/HiFi.conf:49
+#: ucm2/Intel/sof-hda-dsp/HiFi.conf:32
+#: ucm2/Qualcomm/apq8016-sbc/HiFi.conf:144
+#: ucm2/sof-soundwire/acp-dmic.conf:2
+#: ucm2/sof-soundwire/dmic.conf:2
+msgid "Digital Microphone"
+msgstr ""
+
+#: ucm2/Intel/skylake-rt286/HiFi.conf:83
+msgid "Digital Stereo Microphone"
+msgstr ""
+
+#: ucm2/MediaTek/mt8365-evk/HiFi.conf:90
+#: ucm2/MediaTek/mt8366-evk/HiFi.conf:100
+#: ucm2/MediaTek/mt8370-evk/HiFi.conf:136
+#: ucm2/MediaTek/mt8390-evk/HiFi.conf:136
+#: ucm2/MediaTek/mt8391-evk/HiFi.conf:126
+#: ucm2/MediaTek/mt8395-evk/HiFi.conf:154
+msgid "Digital microphone"
+msgstr ""
+
+#: ucm2/common/directm.conf:36
+msgid "Direct ${CardName}"
+msgstr ""
+
+#: ucm2/common/directm.conf:34
+msgid "Direct ${var:__CardName}"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44C-HiFi.conf:107
+msgid "Direct Out 1"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44C-HiFi.conf:203
+msgid "Direct Out 1 & 2"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44C-HiFi.conf:123
+msgid "Direct Out 2"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44C-HiFi.conf:139
+msgid "Direct Out 3"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44C-HiFi.conf:221
+msgid "Direct Out 3 & 4"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44C-HiFi.conf:155
+msgid "Direct Out 4"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44C-HiFi.conf:171
+msgid "Direct Out 5"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44C-HiFi.conf:239
+msgid "Direct Out 5 & 6"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44C-HiFi.conf:187
+msgid "Direct Out 6"
+msgstr ""
+
+#: ucm2/HDA/HiFi-mic.conf:248
+msgid "Dock Stereo Microphone"
+msgstr ""
+
+#: ucm2/MediaTek/mt8365-evk/HiFi.conf:52
+#: ucm2/MediaTek/mt8366-evk/HiFi.conf:47
+#: ucm2/MediaTek/mt8370-evk/HiFi.conf:99
+#: ucm2/MediaTek/mt8390-evk/HiFi.conf:99
+#: ucm2/MediaTek/mt8391-evk/HiFi.conf:68
+#: ucm2/MediaTek/mt8395-evk/HiFi.conf:108
+msgid "Earphone microphone"
+msgstr ""
+
+#: ucm2/MediaTek/mt8365-evk/HiFi.conf:32
+#: ucm2/MediaTek/mt8366-evk/HiFi.conf:24
+#: ucm2/MediaTek/mt8370-evk/HiFi.conf:76
+#: ucm2/MediaTek/mt8390-evk/HiFi.conf:76
+#: ucm2/MediaTek/mt8391-evk/HiFi.conf:44
+#: ucm2/MediaTek/mt8395-evk/HiFi.conf:85
+#: ucm2/MediaTek/sof-mt8395-evk/HiFi.conf:28
+msgid "Earphone speaker"
+msgstr ""
+
+#: ucm2/Tegra/max98089/lge-x3-VoiceCall.conf:36
+msgid "Earpiece"
+msgstr ""
+
+#: ucm2/Qualcomm/apq8016-sbc/HiFi.conf:66
+#: ucm2/Qualcomm/qcs8300/arduino-monza/HiFi.conf:76
+#: ucm2/Qualcomm/shikra/shikra-iqs-evk/HiFi.conf:17
+msgid "Earpiece playback"
+msgstr ""
+
+#: ucm2/MediaTek/mt8365-evk/init.conf:10
+msgid "Enable SOF"
+msgstr ""
+
+#: ucm2/Tegra/max98089/lge-x3-HiFi.conf:114
+#: ucm2/Tegra/rt5631/Asus-Transformer-HiFi.conf:81
+#: ucm2/Tegra/wm8903/Asus-Transformer-HiFi.conf:78
+msgid "External Microphone"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44-HiFi.conf:109
+#: ucm2/USB-Audio/Steinberg/UR44C-HiFi.conf:89
+msgid "FX Bus"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828.conf:4
+msgid "Factory Settings - Stereo Outputs + Inputs"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Duo-Multitrack-Capture.conf:70
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture-Dynamic.conf:70
+msgid "Fader 1"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Duo-Multitrack-Capture.conf:89
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture-Dynamic.conf:89
+msgid "Fader 2"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Duo-Multitrack-Capture.conf:108
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture-Dynamic.conf:108
+msgid "Fader 3"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Duo-Multitrack-Capture.conf:127
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture-Dynamic.conf:127
+msgid "Fader 4"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture-Dynamic.conf:146
+msgid "Fader 5"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture-Dynamic.conf:165
+msgid "Fader 6"
+msgstr ""
+
+#: ucm2/USB-Audio/RME/Fireface-UCX.conf:1
+msgid "Fireface UCX"
+msgstr ""
+
+#: ucm2/USB-Audio/RME/Fireface-UCX-II.conf:1
+msgid "Fireface UCX II"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i.conf:87
+msgid "Focusrite Scarlett ${var:Model} ${var:Generation} Gen"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20.conf:168
+msgid "Focusrite Scarlett 18i20 ${var:Generation} Gen"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Vocaster-One.conf:1
+msgid "Focusrite Vocaster One"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Vocaster-Two.conf:1
+msgid "Focusrite Vocaster Two"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44-HiFi.conf:128
+msgid "Front 1"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44-HiFi.conf:224
+msgid "Front 1 & 2"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44-HiFi.conf:144
+msgid "Front 2"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44-HiFi.conf:278
+msgid "Front 2 & 3"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44-HiFi.conf:160
+msgid "Front 3"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44-HiFi.conf:242
+msgid "Front 3 & 4"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44-HiFi.conf:176
+msgid "Front 4"
+msgstr ""
+
+#: ucm2/USB-Audio/Gigabyte/Aorus-Master-Main-Audio-HiFi.conf:15
+#: ucm2/USB-Audio/Realtek/ALC1220-VB-Desktop-HiFi.conf:30
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:17
+msgid "Front Headphones"
+msgstr ""
+
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:211
+msgid "Front Line Out"
+msgstr ""
+
+#: ucm2/AMD/acp3x-alc5682-max98357/HiFi.conf:73
+#: ucm2/HDA/DualCodecs/HiFi.conf:151
+#: ucm2/MediaTek/mt8196-sof/nau8825-nau8318/HiFi.conf:35
+#: ucm2/USB-Audio/Gigabyte/Aorus-Master-Main-Audio-HiFi.conf:54
+#: ucm2/USB-Audio/Realtek/ALC1220-VB-Desktop-HiFi.conf:69
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:123
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:141
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:159
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:173
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:212
+msgid "Front Microphone"
+msgstr ""
+
+#: ucm2/HDA/HiFi-mic.conf:262
+#: ucm2/HDA/HiFi-mic.conf:290
+msgid "Front Stereo Microphone"
+msgstr ""
+
+#: ucm2/USB-Audio/GoXLR/GoXLR-HiFi.conf:71
+#: ucm2/USB-Audio/RODE/RODECaster-Duo-Multitrack-Playback.conf:55
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Playback.conf:55
+#: ucm2/USB-Audio/Roland/BridgeCastXV2-Hifi.conf:64
+#: ucm2/USB-Audio/Sony/Inzone-H9-H7-HiFi.conf:11
+#: ucm2/USB-Audio/Teufel/CAGE-PRO-HiFi.conf:16
+msgid "Game"
+msgstr ""
+
+#: ucm2/USB-Audio/Roland/BridgeCast-Hifi.conf:56
+#: ucm2/USB-Audio/Roland/BridgeCastV2-Hifi.conf:62
+msgid "Game L/R"
+msgstr ""
+
+#: ucm2/USB-Audio/Gigabyte/Aorus-Master-Main-Audio.conf:1
+msgid "Gigabyte Aorus Integrated Audio"
+msgstr ""
+
+#: ucm2/USB-Audio/GoXLR/GoXLR.conf:4
+msgid "GoXLR"
+msgstr ""
+
+#: ucm2/USB-Audio/GoXLR/GoXLR.conf:14
+msgid "GoXLR Mini"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Vocaster-Two-HiFi.conf:151
+msgid "Guest Mic"
+msgstr ""
+
+#: ucm2/HDA/DualCodecs/DualCodecs.conf:1
+msgid "HDAudio with dual HD-audio codecs"
+msgstr ""
+
+#: ucm2/Amlogic/p241/p241-HiFi.conf:26
+msgid "HDMI"
+msgstr ""
+
+#: ucm2/codecs/hda/hdmi.conf:40
+msgid "HDMI / DisplayPort ${var:__Number} Output"
+msgstr ""
+
+#: ucm2/MediaTek/mtk-rt5650/HDMI.conf:2
+msgid "HDMI Audio"
+msgstr ""
+
+#: ucm2/Qualcomm/apq8016-sbc/HDMI.conf:12
+#: ucm2/Qualcomm/apq8096/HDMI.conf:19
+#: ucm2/Qualcomm/qcs6490/QCS6490-Thundercomm-RubikPi3/HiFi.conf:20
+#: ucm2/Qualcomm/sdm845/HDMI.conf:20
+#: ucm2/Qualcomm/sm8250/HDMI.conf:20
+msgid "HDMI Digital Stereo Output"
+msgstr ""
+
+#: ucm2/Rockchip/max98090/HiFi.conf:123
+msgid "HDMI Jack"
+msgstr ""
+
+#: ucm2/MediaTek/mt8395-evk/HiFi.conf:54
+msgid "HDMI RX"
+msgstr ""
+
+#: ucm2/MediaTek/mt8365-evk/HiFi.conf:2
+#: ucm2/MediaTek/mt8370-evk/HiFi.conf:8
+#: ucm2/MediaTek/mt8390-evk/HiFi.conf:8
+#: ucm2/MediaTek/mt8395-evk/HiFi.conf:8
+#: ucm2/MediaTek/sof-mt8395-evk/HiFi.conf:8
+#: ucm2/Qualcomm/apq8016-sbc/apq8016-sbc.conf:9
+#: ucm2/Qualcomm/apq8096/apq8096.conf:10
+#: ucm2/conf.d/DB410c/DB410c.conf:9
+#: ucm2/conf.d/DB820c/DB820c.conf:10
+#: ucm2/conf.d/apq8096/DB820c.conf:10
+#: ucm2/module/snd_soc_apq8016_sbc.conf:9
+#: ucm2/module/snd_soc_apq8096.conf:10
+msgid "HDMI output"
+msgstr ""
+
+#: ucm2/Qualcomm/sdm845/sdm845.conf:10
+#: ucm2/Qualcomm/sm8250/Qualcomm-RB5-WSA8815-Speakers-DMIC0.conf:10
+#: ucm2/conf.d/sdm845/DB845c.conf:10
+#: ucm2/conf.d/sm8250/Qualcomm-RB5-WSA8815-Speakers-DMIC0.conf:10
+#: ucm2/module/snd_soc_sdm845.conf:10
+msgid "HDMI output."
+msgstr ""
+
+#: ucm2/Qualcomm/qcs8300/arduino-monza/HiFi.conf:103
+#: ucm2/Qualcomm/x1e80100/Elite-14-HiFi.conf:119
+#: ucm2/Qualcomm/x1e80100/IdeaCentre-HiFi.conf:110
+#: ucm2/Qualcomm/x1e80100/T14s-HiFi.conf:160
+msgid "HDMI playback"
+msgstr ""
+
+#: ucm2/Intel/broxton-rt298/Hdmi.conf:4
+#: ucm2/Intel/hda-dsp/Hdmi1.conf:5
+#: ucm2/Intel/kblrt5660/Hdmi1.conf:5
+#: ucm2/Intel/skylake-rt286/Hdmi1.conf:5
+#: ucm2/Intel/sof-ehl-rt5660/Hdmi.conf:4
+msgid "HDMI/Display Port 1 Stereo"
+msgstr ""
+
+#: ucm2/Intel/broxton-rt298/Hdmi.conf:25
+#: ucm2/Intel/hda-dsp/Hdmi2.conf:5
+#: ucm2/Intel/kblrt5660/Hdmi2.conf:5
+#: ucm2/Intel/skylake-rt286/Hdmi2.conf:5
+#: ucm2/Intel/sof-ehl-rt5660/Hdmi.conf:25
+msgid "HDMI/Display Port 2 Stereo"
+msgstr ""
+
+#: ucm2/Intel/sof-ehl-rt5660/Hdmi.conf:46
+msgid "HDMI/Display Port 3 Stereo"
+msgstr ""
+
+#: ucm2/Intel/sof-ehl-rt5660/Hdmi.conf:67
+msgid "HDMI/Display Port 4 Stereo"
+msgstr ""
+
+#: ucm2/Qualcomm/qcs6490/QCS6490-Radxa-Dragon-Q6A/HiFi.conf:40
+msgid "HDMI/DisplayPort0 playback"
+msgstr ""
+
+#: ucm2/USB-Audio/HP/Thunderbolt-Dock-Audio-Headset.conf:1
+msgid "HP Thunderbolt Dock G2 headset"
+msgstr ""
+
+#: ucm2/NXP/iMX8/Librem_5/HiFi.conf:10
+#: ucm2/NXP/iMX8/Librem_5_Devkit/HiFi.conf:21
+msgid "Handset"
+msgstr ""
+
+#: ucm2/MediaTek/mt8195_demo/HiFi.conf:59
+msgid "Hdmi/DP output"
+msgstr ""
+
+#: ucm2/IO-Boards/Toradex/verdin/dahlia-HiFi.conf:6
+#: ucm2/NXP/iMX6/Toradex/apalis-imx6/HiFi.conf:4
+#: ucm2/NXP/iMX6/Toradex/colibri-imx6/HiFi.conf:4
+#: ucm2/NXP/iMX7/Toradex/colibri-imx7/HiFi.conf:4
+#: ucm2/NXP/iMX8/Toradex/apalis-imx8/HiFi.conf:4
+#: ucm2/NXP/iMX8X/Toradex/colibri-imx8x/HiFi.conf:4
+msgid "Headphone"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/M2-HiFi.conf:27
+#: ucm2/USB-Audio/MOTU/M4-HiFi.conf:43
+#: ucm2/USB-Audio/MOTU/M6-HiFi.conf:47
+msgid "Headphone + Monitor Out"
+msgstr ""
+
+#: ucm2/USB-Audio/Audient/Audient-EVO4-HiFi-0006.conf:43
+msgid "Headphone / Line Out"
+msgstr ""
+
+#: ucm2/Qualcomm/qcm6490/QCM6490-IDP/HiFi.conf:63
+#: ucm2/Qualcomm/sm8550/HDK/HiFi.conf:66
+msgid "Headphone Microphone"
+msgstr ""
+
+#: ucm2/USB-Audio/NativeInstruments/Traktor-Kontrol-Z1-Mixer.conf:37
+msgid "Headphone Out"
+msgstr ""
+
+#: ucm2/Qualcomm/qcs8300/arduino-monza/HiFi.conf:50
+msgid "Headphone Output"
+msgstr ""
+
+#: ucm2/AMD/acp-da7219-rt5682-max98357/HiFi.conf:11
+#: ucm2/AMD/acp3x-alc5682-alc1015/HiFi.conf:45
+#: ucm2/AMD/acp3x-alc5682-max98357/HiFi.conf:47
+#: ucm2/AMD/acp3x-es83xx/HiFi.conf:49
+#: ucm2/AMD/acp5x/HiFi.conf:30
+#: ucm2/Allwinner/A64/PinePhone/HiFi.conf:93
+#: ucm2/Allwinner/A64/PinePhone/VoiceCall.conf:99
+#: ucm2/Allwinner/sun4i-h616/HiFi.conf:24
+#: ucm2/HDA/DualCodecs/HiFi.conf:87
+#: ucm2/HDA/HiFi-analog.conf:122
+#: ucm2/IO-Boards/Toradex/apalis/eval-HiFi.conf:6
+#: ucm2/IO-Boards/Toradex/aquila/dev-HiFi.conf:6
+#: ucm2/IO-Boards/Toradex/smarc/dev-HiFi.conf:6
+#: ucm2/IO-Boards/Toradex/verdin/dev-HiFi.conf:6
+#: ucm2/Intel/avs/avs_da7219/avs_da7219-HiFi.conf:2
+#: ucm2/Intel/avs/avs_nau8825/avs_nau8825-HiFi.conf:2
+#: ucm2/Intel/avs/avs_rt5663/Google-Eve-1.0-HiFi.conf:2
+#: ucm2/Intel/avs/avs_rt5663/HP-Soraka-1.0-HiFi.conf:2
+#: ucm2/Intel/bdw-rt5677/HiFi.conf:102
+#: ucm2/Intel/broadwell-rt286/HiFi.conf:31
+#: ucm2/Intel/broxton-rt298/HiFi.conf:37
+#: ucm2/Intel/chtrt5645/HiFi.conf:111
+#: ucm2/Intel/chtrt5650/HiFi.conf:53
+#: ucm2/Intel/hda-dsp/HiFi.conf:16
+#: ucm2/Intel/skylake-rt286/HiFi.conf:15
+#: ucm2/Intel/sof-essx8336/HiFi.conf:97
+#: ucm2/Intel/sof-glkda7219max/HiFi.conf:23
+#: ucm2/MediaTek/mt8183/mt8183_da7219_rt1015p/HiFi.conf:20
+#: ucm2/MediaTek/mt8183/mt8183_mt6358_ts3a227_max98357/HiFi.conf:44
+#: ucm2/MediaTek/mt8192/mt6359-rt1015p-rt5682/HiFi.conf:29
+#: ucm2/MediaTek/mt8195-sof/mt6359-rt1019-rt5682/HiFi.conf:32
+#: ucm2/MediaTek/mt8196-sof/nau8825-nau8318/HiFi.conf:17
+#: ucm2/MediaTek/mtk-rt5650/HiFi.conf:30
+#: ucm2/NXP/iMX8/Librem_5/HiFi.conf:72
+#: ucm2/Qualcomm/sc7180/rt5682-max98357a/HiFi.conf:22
+#: ucm2/Qualcomm/sm8650/QRD/HiFi.conf:32
+#: ucm2/Rockchip/es8316/HiFi.conf:45
+#: ucm2/Rockchip/max98090/HiFi.conf:80
+#: ucm2/Rockchip/rk3399-gru-sound/HiFi.conf:78
+#: ucm2/Rockchip/rk3588-es8316/HiFi.conf:2
+#: ucm2/Rockchip/rk817-sound/HiFi.conf:51
+#: ucm2/Tegra/max98089/lge-x3-HiFi.conf:36
+#: ucm2/Tegra/rt5631/Asus-Transformer-HiFi.conf:30
+#: ucm2/Tegra/wm8903/Acer-A500-HiFi.conf:55
+#: ucm2/Tegra/wm8903/Asus-Transformer-HiFi.conf:30
+#: ucm2/USB-Audio/Audient/Audient-iD14-HiFi-0008.conf:43
+#: ucm2/USB-Audio/Beacn/Beacn-Mic-HiFi.conf:30
+#: ucm2/USB-Audio/Beacn/Beacn-Studio-USB1-HiFi.conf:2
+#: ucm2/USB-Audio/Beacn/Beacn-Studio-USB1-Link-HiFi.conf:74
+#: ucm2/USB-Audio/Common/HeadphonesOnly-HiFi.conf:2
+#: ucm2/USB-Audio/Dell/WD15-Dock-HiFi.conf:2
+#: ucm2/USB-Audio/HP/Thunderbolt-Dock-Audio-Headset-HiFi.conf:2
+#: ucm2/USB-Audio/Lenovo/ThinkStation-P620-Main-HiFi.conf:2
+#: ucm2/USB-Audio/RME/Fireface-UCX-HiFi.conf:206
+#: ucm2/USB-Audio/RME/Fireface-UCX-II-HiFi.conf:220
+#: ucm2/codecs/cx2072x/HeadPhones.conf:2
+#: ucm2/codecs/es8316/HeadPhones.conf:2
+#: ucm2/codecs/max98090/Headphones.conf:2
+#: ucm2/codecs/nau8824/HeadPhones.conf:2
+#: ucm2/codecs/rt5640/HeadPhones.conf:2
+#: ucm2/codecs/rt5651/HeadPhones-swapped.conf:2
+#: ucm2/codecs/rt5651/HeadPhones.conf:2
+#: ucm2/codecs/rt5672/HeadPhones.conf:2
+#: ucm2/codecs/wm5102/HeadPhones.conf:2
+#: ucm2/sof-soundwire/cs42l43.conf:4
+#: ucm2/sof-soundwire/cs42l45.conf:4
+#: ucm2/sof-soundwire/cs47l47.conf:4
+#: ucm2/sof-soundwire/es9356.conf:48
+#: ucm2/sof-soundwire/rt5682.conf:4
+#: ucm2/sof-soundwire/rt700.conf:4
+#: ucm2/sof-soundwire/rt711-sdca.conf:4
+#: ucm2/sof-soundwire/rt711.conf:4
+#: ucm2/sof-soundwire/rt712.conf:98
+#: ucm2/sof-soundwire/rt713.conf:11
+#: ucm2/sof-soundwire/rt721.conf:99
+#: ucm2/sof-soundwire/rt722.conf:62
+#: ucm2/sof-soundwire/rt766.conf:32
+#: ucm2/sof-soundwire/tac5572.conf:45
+msgid "Headphones"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:157
+msgid "Headphones (1)"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:174
+msgid "Headphones (2)"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i.conf:5
+msgid "Headphones / Line 1-2"
+msgstr ""
+
+#: ucm2/USB-Audio/Creative/SoundBlaster-G8-HiFi.conf:2
+msgid "Headphones / Line Out"
+msgstr ""
+
+#: ucm2/USB-Audio/Audient/Audient-iD4-HiFi-0003.conf:17
+#: ucm2/USB-Audio/Audient/Audient-iD4-HiFi-0009.conf:49
+msgid "Headphones / Monitor"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20-HiFi.conf:157
+msgid "Headphones 1"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20-HiFi.conf:176
+#: ucm2/codecs/rt5640/HeadPhones2.conf:4
+msgid "Headphones 2"
+msgstr ""
+
+#: ucm2/Qualcomm/sm8550/HDK/HiFi.conf:31
+msgid "Headphones Playback"
+msgstr ""
+
+#: ucm2/HDA/HiFi-mic.conf:227
+msgid "Headphones Stereo Microphone"
+msgstr ""
+
+#: ucm2/Qualcomm/apq8016-sbc/HiFi.conf:31
+#: ucm2/Qualcomm/apq8096/HiFi.conf:39
+#: ucm2/Qualcomm/kaanapali/MTP/HiFi.conf:34
+#: ucm2/Qualcomm/qcm6490/QCM6490-IDP/HiFi.conf:46
+#: ucm2/Qualcomm/qcs615/HiFi.conf:12
+#: ucm2/Qualcomm/qcs6490/QCS6490-Radxa-Dragon-Q6A/HiFi.conf:15
+#: ucm2/Qualcomm/qcs6490/QCS6490-Thundercomm-RubikPi3/HiFi.conf:30
+#: ucm2/Qualcomm/sc8280xp/HiFi.conf:36
+#: ucm2/Qualcomm/sdm845/HiFi-MM1.conf:48
+#: ucm2/Qualcomm/sm8750/MTP/HiFi.conf:34
+#: ucm2/Qualcomm/x1e80100/Elite-14-HiFi.conf:42
+#: ucm2/Qualcomm/x1e80100/HiFi.conf:43
+#: ucm2/Qualcomm/x1e80100/IdeaCentre-HiFi.conf:19
+#: ucm2/Qualcomm/x1e80100/Latitude7455-HiFi.conf:40
+#: ucm2/Qualcomm/x1e80100/T14s-HiFi.conf:40
+msgid "Headphones playback"
+msgstr ""
+
+#: ucm2/NXP/iMX8/Librem_5_Devkit/HiFi.conf:49
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:89
+msgid "Headset"
+msgstr ""
+
+#: ucm2/USB-Audio/Presonus/Revelator-IO-44-HiFi.conf:127
+msgid "Headset Mic"
+msgstr ""
+
+#: ucm2/AMD/acp-da7219-rt5682-max98357/HiFi.conf:37
+#: ucm2/AMD/acp3x-alc5682-alc1015/HiFi.conf:76
+#: ucm2/AMD/acp3x-es83xx/HiFi.conf:66
+#: ucm2/AMD/acp5x/HiFi.conf:114
+#: ucm2/Allwinner/A64/PinePhone/HiFi.conf:69
+#: ucm2/Allwinner/A64/PinePhone/VoiceCall.conf:75
+#: ucm2/Intel/avs/avs_da7219/avs_da7219-HiFi.conf:21
+#: ucm2/Intel/avs/avs_nau8825/avs_nau8825-HiFi.conf:19
+#: ucm2/Intel/avs/avs_rt5663/Google-Eve-1.0-HiFi.conf:18
+#: ucm2/Intel/avs/avs_rt5663/HP-Soraka-1.0-HiFi.conf:18
+#: ucm2/Intel/bdw-rt5677/HiFi.conf:152
+#: ucm2/Intel/broadwell-rt286/HiFi.conf:79
+#: ucm2/Intel/broxton-rt298/HiFi.conf:86
+#: ucm2/Intel/chtrt5645/HiFi.conf:188
+#: ucm2/Intel/chtrt5650/HiFi.conf:96
+#: ucm2/Intel/hda-dsp/HiFi.conf:62
+#: ucm2/Intel/skylake-rt286/HiFi.conf:58
+#: ucm2/Intel/sof-ehl-rt5660/HiFi.conf:59
+#: ucm2/Intel/sof-essx8336/HiFi.conf:122
+#: ucm2/Intel/sof-glkda7219max/HiFi.conf:54
+#: ucm2/MediaTek/mt8183/mt8183_da7219_rt1015p/HiFi.conf:70
+#: ucm2/MediaTek/mt8183/mt8183_mt6358_ts3a227_max98357/HiFi.conf:63
+#: ucm2/MediaTek/mt8192/mt6359-rt1015p-rt5682/HiFi.conf:65
+#: ucm2/MediaTek/mt8195-sof/mt6359-rt1019-rt5682/HiFi.conf:68
+#: ucm2/MediaTek/mt8196-sof/nau8825-nau8318/HiFi.conf:53
+#: ucm2/MediaTek/mtk-rt5650/HiFi.conf:70
+#: ucm2/NXP/iMX8/Librem_5/HiFi.conf:126
+#: ucm2/Qualcomm/apq8016-sbc/HiFi.conf:80
+#: ucm2/Qualcomm/apq8096/HiFi.conf:76
+#: ucm2/Qualcomm/kaanapali/MTP/HiFi.conf:68
+#: ucm2/Qualcomm/sc7180/rt5682-max98357a/HiFi.conf:78
+#: ucm2/Qualcomm/sm8650/QRD/HiFi.conf:67
+#: ucm2/Qualcomm/sm8750/MTP/HiFi.conf:68
+#: ucm2/Rockchip/max98090/HiFi.conf:102
+#: ucm2/Rockchip/rk3399-gru-sound/HiFi.conf:105
+#: ucm2/Tegra/wm8903/Acer-A500-HiFi.conf:95
+#: ucm2/USB-Audio/Dell/WD15-Dock-HiFi.conf:46
+#: ucm2/USB-Audio/HP/Thunderbolt-Dock-Audio-Headset-HiFi.conf:24
+#: ucm2/USB-Audio/Sony/DualSense-PS5-HiFi.conf:120
+#: ucm2/codecs/cx2072x/HeadsetMic.conf:2
+#: ucm2/codecs/max98090/HeadsetMic.conf:3
+#: ucm2/codecs/nau8824/HeadsetMic.conf:2
+#: ucm2/codecs/rt5640/HeadsetMic.conf:2
+#: ucm2/codecs/rt5672/HeadsetMic.conf:2
+#: ucm2/codecs/wm5102/IN1-HeadsetMic.conf:2
+#: ucm2/codecs/wm5102/IN2-HeadsetMic.conf:2
+#: ucm2/sof-soundwire/cs42l43.conf:25
+#: ucm2/sof-soundwire/es9356.conf:70
+#: ucm2/sof-soundwire/rt5682.conf:27
+#: ucm2/sof-soundwire/rt700.conf:47
+#: ucm2/sof-soundwire/rt711-sdca.conf:22
+#: ucm2/sof-soundwire/rt711.conf:22
+#: ucm2/sof-soundwire/rt713.conf:29
+#: ucm2/sof-soundwire/rt721.conf:124
+#: ucm2/sof-soundwire/rt722.conf:80
+#: ucm2/sof-soundwire/rt766.conf:50
+#: ucm2/sof-soundwire/tac5572.conf:68
+msgid "Headset Microphone"
+msgstr ""
+
+#: ucm2/codecs/rt5640/HeadsetMic2-IN1.conf:2
+msgid "Headset Microphone 2"
+msgstr ""
+
+#: ucm2/codecs/es8316/IN1-HeadsetMic.conf:2
+msgid "Headset Microphone on IN1"
+msgstr ""
+
+#: ucm2/Rockchip/rk3588-es8316/HiFi.conf:22
+#: ucm2/codecs/es8316/IN2-HeadsetMic.conf:2
+#: ucm2/codecs/rt5651/IN2-HeadsetMic.conf:2
+msgid "Headset Microphone on IN2"
+msgstr ""
+
+#: ucm2/codecs/rt5651/IN3-HeadsetMic.conf:2
+msgid "Headset Microphone on IN3"
+msgstr ""
+
+#: ucm2/HDA/HiFi-mic.conf:255
+#: ucm2/sof-soundwire/rt712.conf:116
+msgid "Headset Mono Microphone"
+msgstr ""
+
+#: ucm2/MediaTek/mt8195_demo/HiFi.conf:79
+#: ucm2/Qualcomm/qcs615/HiFi.conf:27
+#: ucm2/Qualcomm/qcs6490/QCS6490-Radxa-Dragon-Q6A/HiFi.conf:60
+#: ucm2/Qualcomm/qcs8300/arduino-monza/HiFi.conf:113
+#: ucm2/Qualcomm/sc8280xp/HiFi.conf:54
+#: ucm2/Qualcomm/x1e80100/Elite-14-HiFi.conf:64
+#: ucm2/Qualcomm/x1e80100/HiFi.conf:115
+#: ucm2/Qualcomm/x1e80100/IdeaCentre-HiFi.conf:44
+#: ucm2/Qualcomm/x1e80100/Latitude7455-HiFi.conf:65
+#: ucm2/Qualcomm/x1e80100/T14s-HiFi.conf:74
+msgid "Headset microphone"
+msgstr ""
+
+#: ucm2/MediaTek/mt8195_demo/HiFi.conf:68
+msgid "Headset speakers"
+msgstr ""
+
+#: ucm2/USB-Audio/Dell/Desktop-Front-Speaker-Headset.conf:13
+msgid "Headset/Headphones"
+msgstr ""
+
+#: ucm2/AMD/acp-da7219-rt5682-max98357/acp-da7219-rt5682-max98357.conf:5
+#: ucm2/AMD/acp3x-alc5682-alc1015/acp3x-alc5682-alc1015.conf:5
+#: ucm2/AMD/acp3x-alc5682-max98357/acp3x-alc5682-max98357.conf:70
+#: ucm2/AMD/acp3x-es83xx/acp3x-es83xx.conf:31
+#: ucm2/AMD/acp5x/acp5x.conf:35
+#: ucm2/AMD/acp5x/acp5x.conf:74
+#: ucm2/Allwinner/A64/PinePhone/PinePhone.conf:16
+#: ucm2/Allwinner/sun4i-h616/h616-audio-codec.conf:7
+#: ucm2/Amlogic/p241/p241.conf:7
+#: ucm2/HDA/DualCodecs/DualCodecs.conf:4
+#: ucm2/HDA/HDA.conf:69
+#: ucm2/IO-Boards/Toradex/apalis/eval.conf:9
+#: ucm2/IO-Boards/Toradex/aquila/dev.conf:9
+#: ucm2/IO-Boards/Toradex/smarc/dev.conf:9
+#: ucm2/IO-Boards/Toradex/verdin/dahlia.conf:9
+#: ucm2/IO-Boards/Toradex/verdin/dev.conf:9
+#: ucm2/Intel/SOF/SOF.conf:5
+#: ucm2/Intel/avs/avs_da7219/avs_da7219.conf:5
+#: ucm2/Intel/avs/avs_dmic/DMIC-2ch.conf:5
+#: ucm2/Intel/avs/avs_dmic/DMIC-4ch.conf:5
+#: ucm2/Intel/avs/avs_max98357a/avs_max98357a.conf:5
+#: ucm2/Intel/avs/avs_max98373/Google-Atlas-1.0.conf:5
+#: ucm2/Intel/avs/avs_max98927/Google-Eve-1.0.conf:5
+#: ucm2/Intel/avs/avs_max98927/HP-Soraka-1.0.conf:5
+#: ucm2/Intel/avs/avs_nau8825/Acer-Lars-1.0.conf:5
+#: ucm2/Intel/avs/avs_nau8825/Google-Cave-1.0.conf:5
+#: ucm2/Intel/avs/avs_nau8825/Hewlett_Packard-Chell-1.0.conf:5
+#: ucm2/Intel/avs/avs_rt5514/Google-Eve-1.0.conf:5
+#: ucm2/Intel/avs/avs_rt5663/Google-Eve-1.0.conf:5
+#: ucm2/Intel/avs/avs_rt5663/HP-Soraka-1.0.conf:5
+#: ucm2/Intel/avs/avs_ssm4567/Hewlett_Packard-Chell-1.0.conf:5
+#: ucm2/Intel/avs/hdaudioB0D2/hdaudioB0D2.conf:5
+#: ucm2/Intel/bdw-rt5677/bdw-rt5677.conf:5
+#: ucm2/Intel/broadwell-rt286/broadwell-rt286.conf:5
+#: ucm2/Intel/broxton-rt298/broxton-rt298.conf:8
+#: ucm2/Intel/bytcht-cx2072x/bytcht-cx2072x.conf:5
+#: ucm2/Intel/bytcht-es8316/bytcht-es8316.conf:5
+#: ucm2/Intel/bytcr-rt5640/bytcr-rt5640.conf:5
+#: ucm2/Intel/bytcr-rt5651/bytcr-rt5651.conf:7
+#: ucm2/Intel/bytcr-wm5102/bytcr-wm5102.conf:5
+#: ucm2/Intel/cht-bsw-rt5672/cht-bsw-rt5672.conf:7
+#: ucm2/Intel/chtmax98090/chtmax98090.conf:4
+#: ucm2/Intel/chtnau8824/chtnau8824.conf:7
+#: ucm2/Intel/chtrt5645/chtrt5645.conf:6
+#: ucm2/Intel/chtrt5650/chtrt5650.conf:5
+#: ucm2/Intel/hda-dsp/hda-dsp.conf:8
+#: ucm2/Intel/kblrt5660/kblrt5660.conf:5
+#: ucm2/Intel/skylake-rt286/skylake-rt286.conf:8
+#: ucm2/Intel/sof-ehl-rt5660/sof-ehl-rt5660.conf:8
+#: ucm2/Intel/sof-essx8336/sof-essx8336.conf:40
+#: ucm2/Intel/sof-glkda7219max/sof-glkda7219max.conf:5
+#: ucm2/Intel/sof-hda-dsp/sof-hda-dsp.conf:43
+#: ucm2/MediaTek/mt8183/mt8183_da7219_rt1015p/mt8183_da7219_rt1015p.conf:5
+#: ucm2/MediaTek/mt8183/mt8183_mt6358_ts3a227_max98357/mt8183_mt6358_ts3a227_max98357.conf:5
+#: ucm2/MediaTek/mt8192/mt6359-rt1015p-rt5682/mt8192_mt6359_rt1015p_rt5682.conf:6
+#: ucm2/MediaTek/mt8195-sof/mt6359-rt1019-rt5682/sof-mt8195-mt6359-rt1019-rt5682.conf:6
+#: ucm2/MediaTek/mt8195_demo/mt8195_demo.conf:5
+#: ucm2/MediaTek/mt8196-sof/nau8825-nau8318/sof-mt8196-nau8825-nau8318.conf:6
+#: ucm2/MediaTek/mt8365-evk/init.conf:5
+#: ucm2/MediaTek/mt8366-evk/init.conf:5
+#: ucm2/MediaTek/mt8370-evk/mt8370-evk.conf:5
+#: ucm2/MediaTek/mt8390-evk/init.conf:5
+#: ucm2/MediaTek/mt8391-evk/init.conf:5
+#: ucm2/MediaTek/mt8395-evk/mt8395-evk.conf:5
+#: ucm2/MediaTek/mtk-rt5650/mtk-rt5650.conf:6
+#: ucm2/MediaTek/sof-mt8395-evk/sof-mt8395-evk.conf:5
+#: ucm2/NXP/iMX6/Toradex/apalis-imx6/apalis-imx6.conf:7
+#: ucm2/NXP/iMX6/Toradex/colibri-imx6/colibri-imx6.conf:7
+#: ucm2/NXP/iMX7/Toradex/colibri-imx7/colibri-imx7.conf:7
+#: ucm2/NXP/iMX8/Librem_5/Librem 5.conf:5
+#: ucm2/NXP/iMX8/Toradex/apalis-imx8/apalis-imx8.conf:7
+#: ucm2/NXP/iMX8X/Toradex/colibri-imx8x/colibri-imx8x.conf:7
+#: ucm2/OMAP/abe-twl6040/Pandaboard/Pandaboard.conf:10
+#: ucm2/OMAP/abe-twl6040/SDP4430/SDP4430.conf:10
+#: ucm2/Qualcomm/apq8016-sbc/apq8016-sbc.conf:5
+#: ucm2/Qualcomm/apq8096/apq8096.conf:5
+#: ucm2/Qualcomm/glymur/ASUS-Zenbook-A14-UX3407NA.conf:5
+#: ucm2/Qualcomm/glymur/ASUS-Zenbook-A16-UX3607OA.conf:5
+#: ucm2/Qualcomm/glymur/GLYMUR-CRD.conf:5
+#: ucm2/Qualcomm/glymur/LENOVO-Slim-7x.conf:5
+#: ucm2/Qualcomm/kaanapali/MTP/Kaanapali-MTP.conf:5
+#: ucm2/Qualcomm/qcm6490/QCM6490-IDP/QCM6490-IDP.conf:5
+#: ucm2/Qualcomm/qcs615/TALOS-EVK.conf:5
+#: ucm2/Qualcomm/qcs6490/QCS6490-RB3Gen2/QCS6490-RB3Gen2.conf:5
+#: ucm2/Qualcomm/qcs6490/QCS6490-Radxa-Dragon-Q6A/QCS6490-Radxa-Dragon-Q6A.conf:5
+#: ucm2/Qualcomm/qcs6490/QCS6490-Thundercomm-RubikPi3/QCS6490-Thundercomm-RubikPi3.conf:5
+#: ucm2/Qualcomm/qcs8300/arduino-monza/arduino-monza.conf:5
+#: ucm2/Qualcomm/qcs8300/monaco-evk/MONACO-EVK.conf:5
+#: ucm2/Qualcomm/sa8775p/lemans-evk/LEMANS-EVK.conf:5
+#: ucm2/Qualcomm/sc7180/adau7002-max98357a/sc7180-adau7002-max98357a.conf:6
+#: ucm2/Qualcomm/sc7180/rt5682-max98357a/sc7180-rt5682-max98357a-1mic.conf:6
+#: ucm2/Qualcomm/sc8280xp/LENOVO-X13s.conf:5
+#: ucm2/Qualcomm/sdm845/Lenovo-YOGA-C630-13Q50.conf:5
+#: ucm2/Qualcomm/sdm845/sdm845.conf:5
+#: ucm2/Qualcomm/shikra/shikra-cqm-evk/shikra-cqm-evk.conf:5
+#: ucm2/Qualcomm/shikra/shikra-cqs-evk/shikra-cqs-evk.conf:5
+#: ucm2/Qualcomm/shikra/shikra-iqs-evk/shikra-iqs-evk.conf:5
+#: ucm2/Qualcomm/sm8250/Qualcomm-RB5-WSA8815-Speakers-DMIC0.conf:5
+#: ucm2/Qualcomm/sm8550/HDK/SM8550-HDK.conf:5
+#: ucm2/Qualcomm/sm8650/MTP/SM8650-MTP.conf:5
+#: ucm2/Qualcomm/sm8650/QRD/SM8650-QRD.conf:5
+#: ucm2/Qualcomm/sm8750/MTP/SM8750-MTP.conf:5
+#: ucm2/Qualcomm/x1e80100/Dell-Latitude-7455.conf:5
+#: ucm2/Qualcomm/x1e80100/Dell-Xps-9345.conf:5
+#: ucm2/Qualcomm/x1e80100/LENOVO-IdeaCentre-mini.conf:5
+#: ucm2/Qualcomm/x1e80100/LENOVO-Slim-7x.conf:5
+#: ucm2/Qualcomm/x1e80100/LENOVO-T14s.conf:5
+#: ucm2/Qualcomm/x1e80100/MICROSOFT-Surface-Pro-11.conf:5
+#: ucm2/Qualcomm/x1e80100/MICROSOFT-Surface-Pro-12in.conf:5
+#: ucm2/Qualcomm/x1e80100/TUXEDO-Elite-14.conf:5
+#: ucm2/Qualcomm/x1e80100/X1E001DE-DEVKIT.conf:5
+#: ucm2/Qualcomm/x1e80100/X1E80100-CRD.conf:5
+#: ucm2/Qualcomm/x1e80100/X1E80100-EVK.conf:5
+#: ucm2/Rockchip/es8316/es8316.conf:5
+#: ucm2/Rockchip/max98090/max98090.conf:7
+#: ucm2/Rockchip/rk3399-gru-sound/rk3399-gru-sound.conf:7
+#: ucm2/Rockchip/rk3588-es8316/rk3588-es8316.conf:5
+#: ucm2/Rockchip/rk817-sound/rk817-sound.conf:5
+#: ucm2/Samsung/snow/snow.conf:7
+#: ucm2/Tegra/max98089/lge-x3.conf:39
+#: ucm2/Tegra/max98090/max98090.conf:5
+#: ucm2/Tegra/rt5631/Asus-Transformer.conf:64
+#: ucm2/Tegra/rt5640/Google-Nexus-7.conf:7
+#: ucm2/Tegra/tegra-hda/tegra-hda.conf:7
+#: ucm2/Tegra/wm8903/Acer-A500.conf:7
+#: ucm2/Tegra/wm8903/Asus-Transformer.conf:36
+#: ucm2/USB-Audio/Audient/Audient-iD14-0002.conf:26
+#: ucm2/USB-Audio/Audient/Audient-iD14-0008.conf:4
+#: ucm2/USB-Audio/BOSS/Katana.conf:5
+#: ucm2/USB-Audio/Behringer/ULM200D.conf:4
+#: ucm2/USB-Audio/Behringer/UMC202HD.conf:4
+#: ucm2/USB-Audio/Behringer/UMC204HD.conf:4
+#: ucm2/USB-Audio/Behringer/UMC404HD.conf:4
+#: ucm2/USB-Audio/Common/HeadphonesOnly.conf:4
+#: ucm2/USB-Audio/Creative/SoundBlaster-G8.conf:11
+#: ucm2/USB-Audio/Dell/WD15-Dock.conf:5
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20.conf:171
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i.conf:90
+#: ucm2/USB-Audio/Focusrite/Vocaster-One.conf:4
+#: ucm2/USB-Audio/Focusrite/Vocaster-Two.conf:4
+#: ucm2/USB-Audio/HP/Thunderbolt-Dock-Audio-Headset.conf:4
+#: ucm2/USB-Audio/Lenovo/ThinkStation-P620-Main.conf:3
+#: ucm2/USB-Audio/Lenovo/ThinkStation-P620-Rear.conf:3
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5.conf:4
+#: ucm2/USB-Audio/Presonus/Revelator-IO-44.conf:4
+#: ucm2/USB-Audio/RME/Fireface-UCX-II.conf:32
+#: ucm2/USB-Audio/RME/Fireface-UCX.conf:28
+#: ucm2/USB-Audio/SolidStateLabs/SSL2.conf:47
+#: ucm2/USB-Audio/Sony/Inzone-H9-H7.conf:4
+#: ucm2/USB-Audio/Steinberg/UR22C.conf:16
+#: ucm2/USB-Audio/Steinberg/UR22mkII.conf:4
+#: ucm2/USB-Audio/Steinberg/UR24C.conf:16
+#: ucm2/USB-Audio/Steinberg/UR44.conf:18
+#: ucm2/USB-Audio/Steinberg/UR44C.conf:4
+#: ucm2/USB-Audio/TASCAM/US2x2HR.conf:4
+#: ucm2/USB-Audio/Teufel/CAGE-PRO.conf:7
+#: ucm2/USB-Audio/UniversalAudio/Volt2.conf:4
+#: ucm2/conf.d/DB410c/DB410c.conf:5
+#: ucm2/conf.d/DB820c/DB820c.conf:5
+#: ucm2/conf.d/HDA-Intel/HDA-Intel.conf:69
+#: ucm2/conf.d/SC7180/sc7180-adau7002-max98357a.conf:6
+#: ucm2/conf.d/SC7180/sc7180-rt5682-max98357a-1mic.conf:6
+#: ucm2/conf.d/SOF/SOF.conf:5
+#: ucm2/conf.d/VEYRON-I2S/VEYRON-I2S.conf:7
+#: ucm2/conf.d/acp3x-es83xx/acp3x-es83xx.conf:31
+#: ucm2/conf.d/acp3xalc5682101/acp3xalc5682101.conf:5
+#: ucm2/conf.d/acp3xalc5682m98/acp3xalc5682m98.conf:70
+#: ucm2/conf.d/acp5x/Valve-Jupiter-1.conf:35
+#: ucm2/conf.d/acp5x/Valve-Jupiter-1.conf:74
+#: ucm2/conf.d/acpd7219m98357/acpd7219m98357.conf:5
+#: ucm2/conf.d/amd-soundwire/amd-soundwire.conf:5
+#: ucm2/conf.d/apq8096/DB820c.conf:5
+#: ucm2/conf.d/avs_da7219/Google-Atlas-1.0.conf:5
+#: ucm2/conf.d/avs_da7219/Google-Coral-rev2.conf:5
+#: ucm2/conf.d/avs_dmic/Acer-Lars-1.0.conf:5
+#: ucm2/conf.d/avs_dmic/Google-Atlas-1.0.conf:5
+#: ucm2/conf.d/avs_dmic/Google-Cave-1.0.conf:5
+#: ucm2/conf.d/avs_dmic/Google-Coral-rev2.conf:5
+#: ucm2/conf.d/avs_dmic/HP-Soraka-1.0.conf:5
+#: ucm2/conf.d/avs_dmic/Hewlett_Packard-Chell-1.0.conf:5
+#: ucm2/conf.d/avs_max98357a/Acer-Lars-1.0.conf:5
+#: ucm2/conf.d/avs_max98357a/Google-Cave-1.0.conf:5
+#: ucm2/conf.d/avs_max98357a/Google-Coral-rev2.conf:5
+#: ucm2/conf.d/avs_max98373/Google-Atlas-1.0.conf:5
+#: ucm2/conf.d/avs_max98927/Google-Eve-1.0.conf:5
+#: ucm2/conf.d/avs_max98927/HP-Soraka-1.0.conf:5
+#: ucm2/conf.d/avs_nau8825/Acer-Lars-1.0.conf:5
+#: ucm2/conf.d/avs_nau8825/Google-Cave-1.0.conf:5
+#: ucm2/conf.d/avs_nau8825/Hewlett_Packard-Chell-1.0.conf:5
+#: ucm2/conf.d/avs_rt5514/Google-Eve-1.0.conf:5
+#: ucm2/conf.d/avs_rt5663/Google-Eve-1.0.conf:5
+#: ucm2/conf.d/avs_rt5663/HP-Soraka-1.0.conf:5
+#: ucm2/conf.d/avs_ssm4567/Hewlett_Packard-Chell-1.0.conf:5
+#: ucm2/conf.d/bdw-rt5677/bdw-rt5677.conf:5
+#: ucm2/conf.d/broadwell-rt286/broadwell-rt286.conf:5
+#: ucm2/conf.d/broxton-rt298/broxton-rt298.conf:8
+#: ucm2/conf.d/bytcht-cx2072x/bytcht-cx2072x.conf:5
+#: ucm2/conf.d/bytcht-es8316/bytcht-es8316.conf:5
+#: ucm2/conf.d/bytcr-rt5640/bytcr-rt5640.conf:5
+#: ucm2/conf.d/bytcr-rt5651/bytcr-rt5651.conf:7
+#: ucm2/conf.d/bytcr-wm5102/bytcr-wm5102.conf:5
+#: ucm2/conf.d/cht-bsw-rt5672/cht-bsw-rt5672.conf:7
+#: ucm2/conf.d/chtmax98090/chtmax98090.conf:4
+#: ucm2/conf.d/chtnau8824/chtnau8824.conf:7
+#: ucm2/conf.d/chtrt5645/chtrt5645.conf:6
+#: ucm2/conf.d/chtrt5650/chtrt5650.conf:5
+#: ucm2/conf.d/fsl-asoc-card/apalis-imx6.conf:7
+#: ucm2/conf.d/fsl-asoc-card/colibri-imx6.conf:7
+#: ucm2/conf.d/glymur/GLYMUR-CRD.conf:5
+#: ucm2/conf.d/gx-sound-card/GXL-P241.conf:7
+#: ucm2/conf.d/gx-sound-card/LIBRETECH-CC.conf:7
+#: ucm2/conf.d/hda-dsp/hda-dsp.conf:8
+#: ucm2/conf.d/hdaudioB0D2/hdaudioB0D2.conf:5
+#: ucm2/conf.d/kaanapali/Kaanapali-MTP.conf:5
+#: ucm2/conf.d/kblrt5660/kblrt5660.conf:5
+#: ucm2/conf.d/mt8183_da7219_r/mt8183_da7219_r.conf:5
+#: ucm2/conf.d/mt8183_mt6358_t/mt8183_mt6358_t.conf:5
+#: ucm2/conf.d/mt8192_mt6359/mt8192_mt6359_rt1015p_rt5682.conf:6
+#: ucm2/conf.d/mt8195_demo/mt8195_demo.conf:5
+#: ucm2/conf.d/mt8370-evk/mt8370-evk.conf:5
+#: ucm2/conf.d/mt8395-evk/mt8395-evk.conf:5
+#: ucm2/conf.d/mtk-rt5650/mtk-rt5650.conf:6
+#: ucm2/conf.d/qcm6490/QCM6490-IDP.conf:5
+#: ucm2/conf.d/qcs615/TALOS-EVK.conf:5
+#: ucm2/conf.d/qcs6490/QCS6490-RB3Gen2.conf:5
+#: ucm2/conf.d/qcs6490/QCS6490-Radxa-Dragon-Q6A.conf:5
+#: ucm2/conf.d/qcs6490/QCS6490-Thundercomm-RubikPi3.conf:5
+#: ucm2/conf.d/qcs6490/RadxaComputerCo.Ltd.-RadxaDragonQ6A-1.0.conf:5
+#: ucm2/conf.d/qcs8300/MONACO-EVK.conf:5
+#: ucm2/conf.d/qcs8300/arduino-monza.conf:5
+#: ucm2/conf.d/rk3399-gru-soun/rk3399-gru-soun.conf:7
+#: ucm2/conf.d/rk3588-es8316/rk3588-es8316.conf:5
+#: ucm2/conf.d/rockchip_es8316/rockchip_es8316.conf:5
+#: ucm2/conf.d/sa8775p/LEMANS-EVK.conf:5
+#: ucm2/conf.d/sdm845/DB845c.conf:5
+#: ucm2/conf.d/sdm845/LENOVO-81JL-LenovoYOGAC630_13Q50-LNVNB161216.conf:5
+#: ucm2/conf.d/shikra/shikra-cqm-evk.conf:5
+#: ucm2/conf.d/shikra/shikra-cqs-evk.conf:5
+#: ucm2/conf.d/shikra/shikra-iqs-evk.conf:5
+#: ucm2/conf.d/simple-card/Librem 5.conf:5
+#: ucm2/conf.d/simple-card/PinePhone.conf:16
+#: ucm2/conf.d/simple-card/apalis-imx8qm.conf:7
+#: ucm2/conf.d/simple-card/apalis-nau8822.conf:9
+#: ucm2/conf.d/simple-card/aquila-wm8904.conf:9
+#: ucm2/conf.d/simple-card/colibri-imx7.conf:7
+#: ucm2/conf.d/simple-card/colibri-imx8x.conf:7
+#: ucm2/conf.d/simple-card/rk817_ext.conf:5
+#: ucm2/conf.d/simple-card/rk817_int.conf:5
+#: ucm2/conf.d/simple-card/rockchip,es8316-codec.conf:5
+#: ucm2/conf.d/simple-card/tdx-smarc-wm8904.conf:9
+#: ucm2/conf.d/simple-card/verdin-nau8822.conf:9
+#: ucm2/conf.d/simple-card/verdin-wm8904.conf:9
+#: ucm2/conf.d/skylake-rt286/skylake-rt286.conf:8
+#: ucm2/conf.d/sm8250/Qualcomm-RB5-WSA8815-Speakers-DMIC0.conf:5
+#: ucm2/conf.d/sm8550/SM8550-HDK.conf:5
+#: ucm2/conf.d/sm8650/SM8650-MTP.conf:5
+#: ucm2/conf.d/sm8650/SM8650-QRD.conf:5
+#: ucm2/conf.d/sm8750/SM8750-MTP.conf:5
+#: ucm2/conf.d/sof-amd-sdw/sof-amd-sdw.conf:5
+#: ucm2/conf.d/sof-ehl-rt5660/sof-ehl-rt5660.conf:8
+#: ucm2/conf.d/sof-essx8336/sof-essx8336.conf:40
+#: ucm2/conf.d/sof-glkda7219ma/sof-glkda7219ma.conf:5
+#: ucm2/conf.d/sof-hda-dsp/sof-hda-dsp.conf:43
+#: ucm2/conf.d/sof-hda-dsp/sof-skl_hda_card.conf:43
+#: ucm2/conf.d/sof-m8195_r1019/sof-m8195_r1019_5682s.conf:6
+#: ucm2/conf.d/sof-mt8195_r101/sof-mt8195_r1019_5682.conf:6
+#: ucm2/conf.d/sof-mt8196-nau8/sof-mt8196-nau8825.conf:6
+#: ucm2/conf.d/sof-mt8395-evk/sof-mt8395-evk.conf:5
+#: ucm2/conf.d/sof-soundwire/sof-soundwire.conf:5
+#: ucm2/conf.d/sun4i-codec/h616-audio-codec.conf:7
+#: ucm2/conf.d/tegra/ASUS Google Nexus 7 ALC5642.conf:7
+#: ucm2/conf.d/tegra/Acer Iconia Tab A500 WM8903.conf:7
+#: ucm2/conf.d/tegra/Asus EeePad Slider WM8903.conf:36
+#: ucm2/conf.d/tegra/Asus EeePad Transformer WM8903.conf:36
+#: ucm2/conf.d/tegra/Asus Transformer Infinity TF700T RT5631.conf:64
+#: ucm2/conf.d/tegra/Asus Transformer Pad TF300T WM8903.conf:36
+#: ucm2/conf.d/tegra/Asus Transformer Pad TF300TG RT5631.conf:64
+#: ucm2/conf.d/tegra/Asus Transformer Pad TF300TL RT5631.conf:64
+#: ucm2/conf.d/tegra/Asus Transformer Prime TF201 RT5631.conf:64
+#: ucm2/conf.d/tegra/GoogleNyanBig.conf:5
+#: ucm2/conf.d/tegra/GoogleNyanBlaze.conf:5
+#: ucm2/conf.d/tegra/LG Optimus 4X HD MAX98089.conf:39
+#: ucm2/conf.d/tegra/LG Optimus Vu MAX98089.conf:39
+#: ucm2/conf.d/tegra-hda/tegra-hda.conf:7
+#: ucm2/conf.d/x1e80100/TUXEDO-TUXEDOElite14Gen1-2.0-TXEM14QX4NM.conf:5
+#: ucm2/conf.d/x1e80100/X1E001DE-DEVKIT.conf:5
+#: ucm2/conf.d/x1e80100/X1E80100-CRD.conf:5
+#: ucm2/conf.d/x1e80100/X1E80100-EVK.conf:5
+#: ucm2/module/snd_soc_apq8016_sbc.conf:5
+#: ucm2/module/snd_soc_apq8096.conf:5
+#: ucm2/module/snd_soc_rk3399_gru_sound.conf:7
+#: ucm2/module/snd_soc_rockchip_max98090.conf:7
+#: ucm2/module/snd_soc_sdm845.conf:5
+#: ucm2/module/snd_soc_snow.conf:7
+#: ucm2/module/snd_soc_tegra_max98090.conf:5
+#: ucm2/sof-soundwire/sof-soundwire.conf:5
+msgid "HiFi (default)"
+msgstr ""
+
+#: ucm2/USB-Audio/Realtek/ALC4080.conf:5
+msgid "HiFi 2.0 channels"
+msgstr ""
+
+#: ucm2/USB-Audio/Realtek/ALC4080.conf:8
+msgid "HiFi 5.1 channels"
+msgstr ""
+
+#: ucm2/USB-Audio/Realtek/ALC4080.conf:11
+msgid "HiFi 7.1 channels"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Vocaster-One-HiFi.conf:127
+#: ucm2/USB-Audio/Focusrite/Vocaster-Two-HiFi.conf:135
+msgid "Host Mic"
+msgstr ""
+
+#: ucm2/USB-Audio/HyperX/SoloCast.conf:1
+msgid "HyperX SoloCast"
+msgstr ""
+
+#: ucm2/USB-Audio/HyperX/SoloCast.conf:4
+msgid "HyperX SoloCast Default"
+msgstr ""
+
+#: ucm2/USB-Audio/HyperX/SoloCast-HiFi.conf:2
+msgid "HyperX SoloCast Mic Input"
+msgstr ""
+
+#: ucm2/MediaTek/mt8195_demo/HiFi.conf:90
+msgid "I2S Line In"
+msgstr ""
+
+#: ucm2/MediaTek/mt8195_demo/HiFi.conf:100
+msgid "I2S Line out"
+msgstr ""
+
+#: ucm2/MediaTek/mt8370-evk/HiFi.conf:166
+#: ucm2/MediaTek/mt8390-evk/HiFi.conf:166
+#: ucm2/MediaTek/mt8391-evk/HiFi.conf:156
+msgid "I2S input"
+msgstr ""
+
+#: ucm2/MediaTek/mt8370-evk/HiFi.conf:176
+#: ucm2/MediaTek/mt8390-evk/HiFi.conf:176
+#: ucm2/MediaTek/mt8391-evk/HiFi.conf:166
+msgid "I2S output"
+msgstr ""
+
+#: ucm2/MediaTek/mt8366-evk/HiFi.conf:146
+msgid "I2S5 input"
+msgstr ""
+
+#: ucm2/MediaTek/mt8366-evk/HiFi.conf:172
+msgid "I2S5 output"
+msgstr ""
+
+#: ucm2/MediaTek/mt8366-evk/HiFi.conf:182
+msgid "I2S6 input"
+msgstr ""
+
+#: ucm2/MediaTek/mt8366-evk/HiFi.conf:192
+msgid "I2S6 output"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/US2x2HR-HiFi.conf:25
+msgid "IN1"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/US2x2HR-HiFi.conf:41
+msgid "IN2"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/UMC202HD-HiFi.conf:55
+#: ucm2/USB-Audio/Behringer/UMC204HD-HiFi.conf:118
+#: ucm2/USB-Audio/Behringer/UMC404HD-HiFi.conf:134
+#: ucm2/USB-Audio/M-Audio/Fast-Track-Ultra-HiFi.conf:337
+#: ucm2/USB-Audio/Rane/SL-1-HiFi.conf:20
+#: ucm2/USB-Audio/Steinberg/UR22mkII-HiFi.conf:26
+msgid "Input 1"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20-HiFi.conf:296
+msgid "Input 1 (Mic)"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i.conf:67
+msgid "Input 1 Inst/Line"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i.conf:22
+msgid "Input 1 Mic"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i.conf:7
+msgid "Input 1 Mic/Inst/Line"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/UMC202HD-HiFi.conf:73
+#: ucm2/USB-Audio/Behringer/UMC204HD-HiFi.conf:136
+#: ucm2/USB-Audio/Behringer/UMC404HD-HiFi.conf:152
+#: ucm2/USB-Audio/M-Audio/Fast-Track-Ultra-HiFi.conf:350
+#: ucm2/USB-Audio/Rane/SL-1-HiFi.conf:29
+#: ucm2/USB-Audio/Steinberg/UR22mkII-HiFi.conf:42
+msgid "Input 2"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20-HiFi.conf:313
+msgid "Input 2 (Mic)"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i.conf:23
+msgid "Input 2 Inst/Line"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i.conf:68
+msgid "Input 2 Mic"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i.conf:8
+msgid "Input 2 Mic/Inst/Line"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/UMC404HD-HiFi.conf:170
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20-HiFi.conf:330
+#: ucm2/USB-Audio/M-Audio/Fast-Track-Ultra-HiFi.conf:363
+msgid "Input 3"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/UMC404HD-HiFi.conf:188
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20-HiFi.conf:347
+#: ucm2/USB-Audio/M-Audio/Fast-Track-Ultra-HiFi.conf:376
+msgid "Input 4"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20-HiFi.conf:364
+msgid "Input 5"
+msgstr ""
+
+#: ucm2/USB-Audio/M-Audio/Fast-Track-Ultra-HiFi.conf:389
+msgid "Input 5/6"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20-HiFi.conf:381
+msgid "Input 6"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20-HiFi.conf:398
+msgid "Input 7"
+msgstr ""
+
+#: ucm2/USB-Audio/M-Audio/Fast-Track-Ultra-HiFi.conf:404
+msgid "Input 7/8 (S/PDIF)"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20-HiFi.conf:415
+msgid "Input 8"
+msgstr ""
+
+#: ucm2/Intel/chtrt5645/chtrt5645.conf:2
+#: ucm2/Intel/chtrt5650/chtrt5650.conf:1
+#: ucm2/conf.d/chtrt5645/chtrt5645.conf:2
+#: ucm2/conf.d/chtrt5650/chtrt5650.conf:1
+msgid "Intel SoC Audio Device"
+msgstr ""
+
+#: ucm2/codecs/rt5645/AnalogMic.conf:2
+msgid "Internal Analog Microphone"
+msgstr ""
+
+#: ucm2/codecs/rt5651/DigitalMic.conf:2
+msgid "Internal Digital Microphone"
+msgstr ""
+
+#: ucm2/Qualcomm/shikra/shikra-cqm-evk/HiFi.conf:42
+msgid "Internal Digital Microphone Capture"
+msgstr ""
+
+#: ucm2/Qualcomm/shikra/shikra-cqs-evk/HiFi.conf:44
+#: ucm2/Qualcomm/shikra/shikra-iqs-evk/HiFi.conf:39
+msgid "Internal Digital Microphone capture"
+msgstr ""
+
+#: ucm2/codecs/rt5672/DMIC1.conf:2
+msgid "Internal Digital Microphone on DMIC1"
+msgstr ""
+
+#: ucm2/codecs/rt5672/DMIC2.conf:2
+msgid "Internal Digital Microphone on DMIC2"
+msgstr ""
+
+#: ucm2/codecs/nau8824/DMIC1_2.conf:4
+#: ucm2/codecs/rt5640/DigitalMics.conf:2
+msgid "Internal Digital Microphones"
+msgstr ""
+
+#: ucm2/Allwinner/A64/PinePhone/HiFi.conf:26
+#: ucm2/Allwinner/A64/PinePhone/VoiceCall.conf:32
+msgid "Internal Earpiece"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:379
+msgid "Internal Loopback"
+msgstr ""
+
+#: ucm2/Qualcomm/qcm6490/QCM6490-IDP/HiFi.conf:32
+#: ucm2/Qualcomm/sc7180/adau7002-max98357a/HiFi.conf:14
+msgid "Internal Mic"
+msgstr ""
+
+#: ucm2/AMD/acp-da7219-rt5682-max98357/HiFi.conf:28
+#: ucm2/AMD/acp3x-alc5682-alc1015/HiFi.conf:65
+#: ucm2/AMD/acp3x-alc5682-max98357/HiFi.conf:118
+#: ucm2/AMD/acp5x/HiFi.conf:88
+#: ucm2/Allwinner/A64/PinePhone/HiFi.conf:46
+#: ucm2/Allwinner/A64/PinePhone/VoiceCall.conf:52
+#: ucm2/Intel/bdw-rt5677/HiFi.conf:139
+#: ucm2/Intel/broadwell-rt286/HiFi.conf:60
+#: ucm2/Intel/chtrt5645/HiFi.conf:148
+#: ucm2/Intel/chtrt5650/HiFi.conf:75
+#: ucm2/Intel/sof-glkda7219max/HiFi.conf:42
+#: ucm2/MediaTek/mt8183/mt8183_da7219_rt1015p/HiFi.conf:50
+#: ucm2/MediaTek/mt8183/mt8183_mt6358_ts3a227_max98357/HiFi.conf:17
+#: ucm2/MediaTek/mt8192/mt6359-rt1015p-rt5682/HiFi.conf:48
+#: ucm2/MediaTek/mt8195-sof/mt6359-rt1019-rt5682/HiFi.conf:94
+#: ucm2/MediaTek/mtk-rt5650/HiFi.conf:55
+#: ucm2/NXP/iMX8/Librem_5/HiFi.conf:102
+#: ucm2/Qualcomm/sc7180/rt5682-max98357a/HiFi.conf:48
+#: ucm2/Rockchip/es8316/HiFi.conf:30
+#: ucm2/Rockchip/max98090/HiFi.conf:63
+#: ucm2/Rockchip/rk3399-gru-sound/HiFi.conf:56
+#: ucm2/Tegra/max98089/lge-x3-HiFi.conf:68
+#: ucm2/Tegra/max98089/lge-x3-VoiceCall.conf:74
+#: ucm2/Tegra/max98090/HiFi.conf:57
+#: ucm2/Tegra/rt5631/Asus-Transformer-HiFi.conf:56
+#: ucm2/Tegra/wm8903/Acer-A500-HiFi.conf:74
+#: ucm2/Tegra/wm8903/Asus-Transformer-HiFi.conf:56
+#: ucm2/USB-Audio/Sony/DualSense-PS5-HiFi.conf:98
+#: ucm2/codecs/cx2072x/InternalMic.conf:2
+#: ucm2/codecs/max98090/InternalMic.conf:3
+#: ucm2/codecs/nau8824/InternalMic.conf:2
+#: ucm2/codecs/wm5102/IN1-InternalMic.conf:2
+#: ucm2/codecs/wm5102/IN3-InternalMic.conf:2
+#: ucm2/sof-soundwire/es9356.conf:102
+msgid "Internal Microphone"
+msgstr ""
+
+#: ucm2/codecs/es8316/IN1-InternalMic.conf:2
+#: ucm2/codecs/rt5640/IN1-InternalMic.conf:2
+#: ucm2/codecs/rt5651/IN1-InternalMic.conf:2
+msgid "Internal Microphone on IN1"
+msgstr ""
+
+#: ucm2/codecs/es8316/IN2-InternalMic.conf:2
+#: ucm2/codecs/rt5651/IN2-InternalMic.conf:2
+msgid "Internal Microphone on IN2"
+msgstr ""
+
+#: ucm2/codecs/rt5640/IN3-InternalMic.conf:2
+msgid "Internal Microphone on IN3"
+msgstr ""
+
+#: ucm2/codecs/rt5651/IN12-InternalMic.conf:2
+msgid "Internal Microphones on IN1 and IN2"
+msgstr ""
+
+#: ucm2/USB-Audio/Sony/DualSense-PS5-HiFi.conf:51
+msgid "Internal Mono Speaker"
+msgstr ""
+
+#: ucm2/Allwinner/sun4i-h616/HiFi.conf:2
+#: ucm2/Rockchip/rk817-sound/HiFi.conf:22
+msgid "Internal Speaker"
+msgstr ""
+
+#: ucm2/USB-Audio/Dell/Desktop-Front.conf:4
+msgid "Internal Speaker/Front Headset"
+msgstr ""
+
+#: ucm2/HDA/HiFi-mic.conf:221
+#: ucm2/HDA/HiFi-mic.conf:303
+msgid "Internal Stereo Microphone"
+msgstr ""
+
+#: ucm2/Samsung/snow/snow.conf:3
+#: ucm2/module/snd_soc_snow.conf:3
+msgid "Internal card"
+msgstr ""
+
+#: ucm2/Qualcomm/glymur/HiFi.conf:38
+#: ucm2/Qualcomm/glymur/Slim7x-HiFi.conf:38
+#: ucm2/Qualcomm/glymur/ZenbookA14-HiFi.conf:34
+#: ucm2/Qualcomm/glymur/ZenbookA16-HiFi.conf:38
+#: ucm2/Qualcomm/kaanapali/MTP/HiFi.conf:53
+#: ucm2/Qualcomm/sc8280xp/HiFi.conf:71
+#: ucm2/Qualcomm/sm8750/MTP/HiFi.conf:53
+#: ucm2/Qualcomm/x1e80100/Elite-14-HiFi.conf:80
+#: ucm2/Qualcomm/x1e80100/HiFi.conf:135
+#: ucm2/Qualcomm/x1e80100/Latitude7455-HiFi.conf:81
+#: ucm2/Qualcomm/x1e80100/Slim7x-HiFi.conf:38
+#: ucm2/Qualcomm/x1e80100/Surface11-HiFi.conf:42
+#: ucm2/Qualcomm/x1e80100/Surface12in-HiFi.conf:35
+#: ucm2/Qualcomm/x1e80100/T14s-HiFi.conf:90
+#: ucm2/Qualcomm/x1e80100/Xps9345-HiFi.conf:38
+msgid "Internal microphones"
+msgstr ""
+
+#: ucm2/Allwinner/A64/PinePhone/HiFi.conf:9
+#: ucm2/Allwinner/A64/PinePhone/VoiceCall.conf:14
+msgid "Internal speaker"
+msgstr ""
+
+#: ucm2/sof-soundwire/cs42l45.conf:16
+#: ucm2/sof-soundwire/cs47l47.conf:16
+msgid "Jack Microphone"
+msgstr ""
+
+#: ucm2/USB-Audio/Teufel/CAGE-PRO.conf:4
+msgid "Lautsprecher Teufel GmbH CAGE PRO"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i.conf:37
+msgid "Line 1-2"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:290
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i.conf:6
+msgid "Line 3-4"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:308
+msgid "Line 5-6"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:326
+msgid "Line 7-8"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/UMC202HD-HiFi.conf:46
+#: ucm2/USB-Audio/Behringer/UMC204HD-HiFi.conf:79
+#: ucm2/USB-Audio/Behringer/UMC404HD-HiFi.conf:95
+msgid "Line A"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/UMC204HD-HiFi.conf:98
+#: ucm2/USB-Audio/Behringer/UMC404HD-HiFi.conf:114
+msgid "Line B"
+msgstr ""
+
+#: ucm2/USB-Audio/Gigabyte/Aorus-Master-Main-Audio-HiFi.conf:34
+#: ucm2/USB-Audio/Lenovo/ThinkStation-P620-Rear-HiFi.conf:2
+#: ucm2/USB-Audio/Realtek/ALC1220-VB-Desktop-HiFi.conf:49
+msgid "Line In"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:588
+msgid "Line In (10)"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:476
+msgid "Line In (3)"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:283
+msgid "Line In (3-4)"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:492
+msgid "Line In (4)"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:508
+msgid "Line In (5)"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:305
+msgid "Line In (5-6)"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:524
+msgid "Line In (6)"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:540
+msgid "Line In (7)"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:328
+msgid "Line In (7-8)"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:556
+msgid "Line In (8)"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:572
+msgid "Line In (9)"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:351
+msgid "Line In (9-10)"
+msgstr ""
+
+#: ucm2/USB-Audio/Creative/SoundBlaster-G8-HiFi.conf:35
+msgid "Line In (Analog)"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/M4-HiFi.conf:110
+#: ucm2/USB-Audio/MOTU/M6-HiFi.conf:146
+msgid "Line In L"
+msgstr ""
+
+#: ucm2/USB-Audio/Presonus/Revelator-IO-44-HiFi.conf:144
+msgid "Line In L/R"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/M4-HiFi.conf:126
+#: ucm2/USB-Audio/MOTU/M6-HiFi.conf:162
+msgid "Line In R"
+msgstr ""
+
+#: ucm2/USB-Audio/Audient/Audient-iD4-HiFi-0009.conf:85
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:35
+msgid "Line Input"
+msgstr ""
+
+#: ucm2/USB-Audio/RME/Fireface-UCX-HiFi.conf:350
+#: ucm2/USB-Audio/RME/Fireface-UCX-II-HiFi.conf:364
+msgid "Line Input 1 (Microphone)"
+msgstr ""
+
+#: ucm2/USB-Audio/RME/Fireface-UCX-HiFi.conf:367
+#: ucm2/USB-Audio/RME/Fireface-UCX-II-HiFi.conf:381
+msgid "Line Input 2 (Microphone)"
+msgstr ""
+
+#: ucm2/USB-Audio/RME/Fireface-UCX-HiFi.conf:384
+#: ucm2/USB-Audio/RME/Fireface-UCX-II-HiFi.conf:398
+msgid "Line Input 3 (Instrument)"
+msgstr ""
+
+#: ucm2/USB-Audio/RME/Fireface-UCX-HiFi.conf:401
+#: ucm2/USB-Audio/RME/Fireface-UCX-II-HiFi.conf:415
+msgid "Line Input 4 (Instrument)"
+msgstr ""
+
+#: ucm2/USB-Audio/RME/Fireface-UCX-HiFi.conf:418
+#: ucm2/USB-Audio/RME/Fireface-UCX-II-HiFi.conf:432
+msgid "Line Input 5+6"
+msgstr ""
+
+#: ucm2/USB-Audio/RME/Fireface-UCX-HiFi.conf:437
+#: ucm2/USB-Audio/RME/Fireface-UCX-II-HiFi.conf:451
+msgid "Line Input 7+8"
+msgstr ""
+
+#: ucm2/HDA/DualCodecs/HiFi.conf:55
+#: ucm2/USB-Audio/Dell/Desktop-Rear-Line.conf:2
+#: ucm2/USB-Audio/Dell/Desktop-Rear.conf:4
+#: ucm2/USB-Audio/Dell/WD15-Dock-HiFi.conf:24
+#: ucm2/USB-Audio/MOTU/M4-HiFi.conf:60
+#: ucm2/USB-Audio/MOTU/M6-HiFi.conf:64
+#: ucm2/USB-Audio/NativeInstruments/Traktor-Kontrol-Z1-Mixer.conf:19
+msgid "Line Out"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:101
+msgid "Line Out (5-6)"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:119
+msgid "Line Out (7-8)"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:137
+msgid "Line Out (9-10)"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/US2x2HR-HiFi.conf:17
+msgid "Line Out / Phones"
+msgstr ""
+
+#: ucm2/HDA/HiFi-analog.conf:181
+msgid "Line Output"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20-HiFi.conf:195
+#: ucm2/USB-Audio/RME/Fireface-UCX-HiFi.conf:225
+#: ucm2/USB-Audio/RME/Fireface-UCX-II-HiFi.conf:239
+msgid "Line Output 1+2"
+msgstr ""
+
+#: ucm2/USB-Audio/RME/Fireface-UCX-HiFi.conf:284
+#: ucm2/USB-Audio/RME/Fireface-UCX-II-HiFi.conf:298
+msgid "Line Output 1-4 (4.0 Surround)"
+msgstr ""
+
+#: ucm2/USB-Audio/RME/Fireface-UCX-HiFi.conf:314
+#: ucm2/USB-Audio/RME/Fireface-UCX-II-HiFi.conf:328
+msgid "Line Output 1-6 (5.1 Surround)"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20-HiFi.conf:214
+#: ucm2/USB-Audio/RME/Fireface-UCX-HiFi.conf:244
+#: ucm2/USB-Audio/RME/Fireface-UCX-II-HiFi.conf:258
+msgid "Line Output 3+4"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20-HiFi.conf:233
+#: ucm2/USB-Audio/RME/Fireface-UCX-HiFi.conf:263
+#: ucm2/USB-Audio/RME/Fireface-UCX-II-HiFi.conf:277
+msgid "Line Output 5+6"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20-HiFi.conf:252
+msgid "Line Output 7+8"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20-HiFi.conf:275
+msgid "Line Output 9+10"
+msgstr ""
+
+#: ucm2/USB-Audio/SolidStateLabs/SSL2-HiFi.conf:39
+msgid "Line Outputs 1/L + 2/R"
+msgstr ""
+
+#: ucm2/USB-Audio/SolidStateLabs/SSL2-HiFi.conf:57
+msgid "Line Outputs 3 + 4"
+msgstr ""
+
+#: ucm2/Intel/kblrt5660/HiFi.conf:48
+msgid "Line capture"
+msgstr ""
+
+#: ucm2/USB-Audio/Rane/SL-1-HiFi.conf:2
+msgid "Line out 1"
+msgstr ""
+
+#: ucm2/USB-Audio/Rane/SL-1-HiFi.conf:11
+msgid "Line out 2"
+msgstr ""
+
+#: ucm2/Intel/kblrt5660/HiFi.conf:16
+msgid "Line playback"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/Flow8-Recording-Hifi.conf:238
+msgid "Line-56 L/R"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/Flow8-Recording-Hifi.conf:256
+msgid "Line-78 L/R"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/Flow8-Recording-Hifi.conf:157
+msgid "Line/Inst 5 (L)"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/Flow8-Recording-Hifi.conf:197
+msgid "Line/Inst 7 (L)"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/Flow8-Recording-Hifi.conf:177
+msgid "Line/Inst(HiZ) 6 (R)"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/Flow8-Recording-Hifi.conf:217
+msgid "Line/Inst(HiZ) 8 (R)"
+msgstr ""
+
+#: ucm2/Intel/sof-ehl-rt5660/HiFi.conf:29
+msgid "Lineout"
+msgstr ""
+
+#: ucm2/MediaTek/mt8365-evk/HiFi.conf:12
+#: ucm2/MediaTek/mt8366-evk/HiFi.conf:2
+#: ucm2/MediaTek/mt8370-evk/HiFi.conf:54
+#: ucm2/MediaTek/mt8390-evk/HiFi.conf:54
+#: ucm2/MediaTek/mt8391-evk/HiFi.conf:21
+#: ucm2/MediaTek/mt8395-evk/HiFi.conf:63
+msgid "Lineout speaker"
+msgstr ""
+
+#: ucm2/USB-Audio/Beacn/Beacn-Studio-USB1-Link-HiFi.conf:56
+#: ucm2/USB-Audio/Beacn/Beacn-Studio-USB1-Link-HiFi.conf:146
+#: ucm2/USB-Audio/Beacn/Beacn-Studio-USB2-HiFi.conf:88
+#: ucm2/USB-Audio/Beacn/Beacn-Studio-USB2-HiFi.conf:160
+msgid "Link 1"
+msgstr ""
+
+#: ucm2/USB-Audio/Beacn/Beacn-Studio-USB1-Link-HiFi.conf:38
+#: ucm2/USB-Audio/Beacn/Beacn-Studio-USB1-Link-HiFi.conf:128
+#: ucm2/USB-Audio/Beacn/Beacn-Studio-USB2-HiFi.conf:70
+#: ucm2/USB-Audio/Beacn/Beacn-Studio-USB2-HiFi.conf:142
+msgid "Link 2"
+msgstr ""
+
+#: ucm2/USB-Audio/Beacn/Beacn-Studio-USB1-Link-HiFi.conf:20
+#: ucm2/USB-Audio/Beacn/Beacn-Studio-USB1-Link-HiFi.conf:110
+#: ucm2/USB-Audio/Beacn/Beacn-Studio-USB2-HiFi.conf:52
+#: ucm2/USB-Audio/Beacn/Beacn-Studio-USB2-HiFi.conf:124
+msgid "Link 3"
+msgstr ""
+
+#: ucm2/USB-Audio/Beacn/Beacn-Studio-USB1-Link-HiFi.conf:2
+#: ucm2/USB-Audio/Beacn/Beacn-Studio-USB1-Link-HiFi.conf:92
+#: ucm2/USB-Audio/Beacn/Beacn-Studio-USB2-HiFi.conf:34
+#: ucm2/USB-Audio/Beacn/Beacn-Studio-USB2-HiFi.conf:106
+msgid "Link 4"
+msgstr ""
+
+#: ucm2/USB-Audio/Audient/Audient-EVO4-HiFi-0006.conf:63
+#: ucm2/USB-Audio/Audient/Audient-EVO4-HiFi-0006.conf:80
+#: ucm2/USB-Audio/Creative/SoundBlaster-G8-HiFi.conf:77
+msgid "Loopback"
+msgstr ""
+
+#: ucm2/USB-Audio/Audient/Audient-EVO4-HiFi-0006.conf:97
+msgid "Loopback (L)"
+msgstr ""
+
+#: ucm2/USB-Audio/Audient/Audient-EVO4-HiFi-0006.conf:112
+msgid "Loopback (R)"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Vocaster-One-HiFi.conf:159
+#: ucm2/USB-Audio/Focusrite/Vocaster-Two-HiFi.conf:221
+msgid "Loopback 1"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:344
+msgid "Loopback 1-2"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Vocaster-One-HiFi.conf:177
+#: ucm2/USB-Audio/Focusrite/Vocaster-Two-HiFi.conf:239
+msgid "Loopback 2"
+msgstr ""
+
+#: ucm2/USB-Audio/Arturia/Minifuse-12-HiFi.conf:94
+#: ucm2/USB-Audio/Arturia/Minifuse-4-HiFi.conf:90
+msgid "Loopback L/R"
+msgstr ""
+
+#: ucm2/USB-Audio/AllenAndHeath/Zedi10-Hifi.conf:81
+msgid "M1"
+msgstr ""
+
+#: ucm2/USB-Audio/AllenAndHeath/Zedi10-Hifi.conf:101
+msgid "M2"
+msgstr ""
+
+#: ucm2/USB-Audio/AllenAndHeath/Zedi10-Hifi.conf:121
+msgid "M3"
+msgstr ""
+
+#: ucm2/USB-Audio/AllenAndHeath/Zedi10-Hifi.conf:141
+msgid "M4"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828.conf:1
+msgid "MOTU D828"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/M2.conf:1
+msgid "MOTU M2"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/M4.conf:1
+msgid "MOTU M4"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/M6.conf:1
+msgid "MOTU M6"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5.conf:1
+msgid "MOTU UltraLite mk5"
+msgstr ""
+
+#: ucm2/MediaTek/mt8192/mt6359-rt1015p-rt5682/mt8192_mt6359_rt1015p_rt5682.conf:1
+#: ucm2/conf.d/mt8192_mt6359/mt8192_mt6359_rt1015p_rt5682.conf:1
+msgid "MT8192 MT6359 RT1015P RT5682 sound card"
+msgstr ""
+
+#: ucm2/MediaTek/mt8195-sof/mt6359-rt1019-rt5682/sof-mt8195-mt6359-rt1019-rt5682.conf:1
+#: ucm2/conf.d/sof-m8195_r1019/sof-m8195_r1019_5682s.conf:1
+#: ucm2/conf.d/sof-mt8195_r101/sof-mt8195_r1019_5682.conf:1
+msgid "MT8195 MT6359 RT1019 RT5682 sound card"
+msgstr ""
+
+#: ucm2/MediaTek/mt8196-sof/nau8825-nau8318/sof-mt8196-nau8825-nau8318.conf:1
+#: ucm2/conf.d/sof-mt8196-nau8/sof-mt8196-nau8825.conf:1
+msgid "MT8196 NAU8825 NAU8318 sound card"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Duo-Multitrack-Capture.conf:51
+#: ucm2/USB-Audio/RODE/RODECaster-Duo.conf:40
+#: ucm2/USB-Audio/RODE/RODECaster-Duo.conf:87
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture-Dynamic.conf:51
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture.conf:44
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II.conf:41
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II.conf:105
+msgid "Main"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:60
+msgid "Main Out A (1-2)"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:81
+msgid "Main Out B / Line Out (3-4)"
+msgstr ""
+
+#: ucm2/USB-Audio/Arturia/Minifuse-4-HiFi.conf:52
+msgid "Main Output 1L/2R"
+msgstr ""
+
+#: ucm2/USB-Audio/Arturia/Minifuse-12-HiFi.conf:76
+#: ucm2/USB-Audio/Digidesign/Digidesign-Mbox-3-HiFi.conf:43
+msgid "Main Output L/R"
+msgstr ""
+
+#: ucm2/Allwinner/A64/PinePhone/PinePhone.conf:21
+#: ucm2/Tegra/max98089/lge-x3.conf:44
+#: ucm2/conf.d/simple-card/PinePhone.conf:21
+#: ucm2/conf.d/tegra/LG Optimus 4X HD MAX98089.conf:44
+#: ucm2/conf.d/tegra/LG Optimus Vu MAX98089.conf:44
+msgid "Make a phone call"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/Flow8-Streaming-Hifi.conf:67
+msgid "Master/Mon L/R"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/Flow8-Recording-Hifi.conf:274
+msgid "Master/Monitor L/R"
+msgstr ""
+
+#: ucm2/Qualcomm/qcs8300/monaco-evk/HiFi.conf:23
+#: ucm2/Qualcomm/sa8775p/lemans-evk/HiFi.conf:23
+#: ucm2/Qualcomm/sdm845/HiFi-MM1.conf:63
+#: ucm2/Qualcomm/sm8250/HiFi.conf:38
+#: ucm2/USB-Audio/Lenovo/ThinkStation-P620-Main-HiFi.conf:12
+#: ucm2/USB-Audio/Lenovo/ThinkStation-P620-Rear-HiFi.conf:13
+#: ucm2/USB-Audio/Rane/SL-1-HiFi.conf:38
+#: ucm2/USB-Audio/Roland/BridgeCast-Hifi.conf:131
+#: ucm2/USB-Audio/Roland/BridgeCastV2-Hifi.conf:137
+#: ucm2/USB-Audio/Roland/BridgeCastXV2-Hifi.conf:139
+msgid "Mic"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:247
+msgid "Mic / Line / Instrument In (1)"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:450
+msgid "Mic / Line / Instrument In (1-2)"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:263
+msgid "Mic / Line / Instrument In (2)"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/Flow8-Recording-Hifi.conf:93
+#: ucm2/USB-Audio/Behringer/ULM200D-HiFi.conf:17
+msgid "Mic 1"
+msgstr ""
+
+#: ucm2/USB-Audio/Audient/Audient-EVO4-HiFi-0006.conf:127
+msgid "Mic 1 / Line 1 / Instrument"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/Flow8-Recording-Hifi.conf:109
+#: ucm2/USB-Audio/Behringer/ULM200D-HiFi.conf:30
+msgid "Mic 2"
+msgstr ""
+
+#: ucm2/USB-Audio/Audient/Audient-EVO4-HiFi-0006.conf:142
+msgid "Mic 2 / Line 2"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/Flow8-Recording-Hifi.conf:125
+msgid "Mic 3"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/Flow8-Recording-Hifi.conf:141
+msgid "Mic 4"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Vocaster-Two-HiFi.conf:167
+msgid "Mic In 1-2"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/M2-HiFi.conf:35
+#: ucm2/USB-Audio/MOTU/M4-HiFi.conf:78
+#: ucm2/USB-Audio/MOTU/M6-HiFi.conf:82
+msgid "Mic In 1L"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/M2-HiFi.conf:51
+#: ucm2/USB-Audio/MOTU/M4-HiFi.conf:94
+#: ucm2/USB-Audio/MOTU/M6-HiFi.conf:98
+msgid "Mic In 2R"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/M6-HiFi.conf:114
+msgid "Mic In 3L"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/M6-HiFi.conf:130
+msgid "Mic In 4R"
+msgstr ""
+
+#: ucm2/USB-Audio/Digidesign/Digidesign-Mbox-3-HiFi.conf:79
+msgid "Mic/Line 1"
+msgstr ""
+
+#: ucm2/USB-Audio/Digidesign/Digidesign-Mbox-3-HiFi.conf:95
+msgid "Mic/Line 2"
+msgstr ""
+
+#: ucm2/USB-Audio/Audient/Audient-iD14-HiFi-0002.conf:85
+#: ucm2/USB-Audio/Audient/Audient-iD14-HiFi-0008.conf:81
+msgid "Mic/Line Input 1"
+msgstr ""
+
+#: ucm2/USB-Audio/Audient/Audient-iD14-HiFi-0002.conf:102
+#: ucm2/USB-Audio/Audient/Audient-iD14-HiFi-0008.conf:98
+msgid "Mic/Line Input 2"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:235
+#: ucm2/USB-Audio/SolidStateLabs/SSL2-HiFi.conf:87
+msgid "Mic/Line/Inst 1"
+msgstr ""
+
+#: ucm2/USB-Audio/Arturia/Minifuse-12-HiFi.conf:152
+#: ucm2/USB-Audio/Arturia/Minifuse-4-HiFi.conf:155
+msgid "Mic/Line/Inst 1 (L)"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:268
+msgid "Mic/Line/Inst 1-2"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:251
+#: ucm2/USB-Audio/SolidStateLabs/SSL2-HiFi.conf:103
+msgid "Mic/Line/Inst 2"
+msgstr ""
+
+#: ucm2/USB-Audio/Arturia/Minifuse-12-HiFi.conf:176
+#: ucm2/USB-Audio/Arturia/Minifuse-4-HiFi.conf:171
+msgid "Mic/Line/Inst 2 (R)"
+msgstr ""
+
+#: ucm2/AMD/acp3x-alc5682-max98357/HiFi.conf:101
+#: ucm2/AMD/acp3x-alc5682-max98357/HiFi.conf:129
+#: ucm2/IO-Boards/Toradex/aquila/dev-HiFi.conf:24
+#: ucm2/IO-Boards/Toradex/smarc/dev-HiFi.conf:24
+#: ucm2/IO-Boards/Toradex/verdin/dahlia-HiFi.conf:24
+#: ucm2/NXP/iMX6/Toradex/apalis-imx6/HiFi.conf:22
+#: ucm2/NXP/iMX6/Toradex/colibri-imx6/HiFi.conf:22
+#: ucm2/NXP/iMX7/Toradex/colibri-imx7/HiFi.conf:22
+#: ucm2/NXP/iMX8/Toradex/apalis-imx8/HiFi.conf:22
+#: ucm2/NXP/iMX8X/Toradex/colibri-imx8x/HiFi.conf:22
+#: ucm2/Rockchip/rk817-sound/HiFi.conf:40
+#: ucm2/USB-Audio/Beacn/Beacn-Mic-HiFi.conf:48
+#: ucm2/USB-Audio/Beacn/Beacn-Studio-USB1-HiFi.conf:20
+#: ucm2/USB-Audio/Beacn/Beacn-Studio-USB1-Link-HiFi.conf:164
+#: ucm2/USB-Audio/Creative/SoundBlaster-G8-HiFi.conf:14
+#: ucm2/USB-Audio/Dell/Desktop-Front-Speaker-Headset.conf:24
+#: ucm2/USB-Audio/Gigabyte/Aorus-Master-Main-Audio-HiFi.conf:44
+#: ucm2/USB-Audio/Presonus/Revelator-IO-44-HiFi.conf:110
+#: ucm2/USB-Audio/RODE/RODECaster-Duo-Multitrack-Capture.conf:42
+#: ucm2/USB-Audio/RODE/RODECaster-Duo.conf:33
+#: ucm2/USB-Audio/RODE/RODECaster-Duo.conf:80
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture-Dynamic.conf:42
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture.conf:35
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II.conf:34
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II.conf:98
+#: ucm2/USB-Audio/Realtek/ALC1220-VB-Desktop-HiFi.conf:59
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:23
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:142
+msgid "Microphone"
+msgstr ""
+
+#: ucm2/sof-soundwire/cs42l43-dmic.conf:4
+#: ucm2/sof-soundwire/cs42l45-dmic.conf:4
+#: ucm2/sof-soundwire/cs47l47-dmic.conf:4
+#: ucm2/sof-soundwire/rt1320.conf:78
+msgid "Microphones"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44-HiFi.conf:66
+msgid "Mix 1"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44-HiFi.conf:84
+msgid "Mix 2"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i-gen4-HiFi.conf:95
+msgid "Monitor Input 3"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i-gen4-HiFi.conf:72
+msgid "Monitor Input 3+4 (stereo)"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i-gen4-HiFi.conf:111
+msgid "Monitor Input 4"
+msgstr ""
+
+#: ucm2/USB-Audio/UniversalAudio/Volt2-HiFi.conf:17
+msgid "Monitor Out"
+msgstr ""
+
+#: ucm2/USB-Audio/Audient/Audient-iD14-HiFi-0008.conf:62
+msgid "Monitor Output 1-2"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/Model12-HiFi.conf:65
+#: ucm2/USB-Audio/UniversalAudio/Volt2-HiFi.conf:25
+msgid "Mono Input 1"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/Model12-HiFi.conf:209
+msgid "Mono Input 10"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/Model12-HiFi.conf:81
+#: ucm2/USB-Audio/UniversalAudio/Volt2-HiFi.conf:41
+msgid "Mono Input 2"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/Model12-HiFi.conf:97
+msgid "Mono Input 3"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/Model12-HiFi.conf:113
+msgid "Mono Input 4"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/Model12-HiFi.conf:129
+msgid "Mono Input 5"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/Model12-HiFi.conf:145
+msgid "Mono Input 6"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/Model12-HiFi.conf:161
+msgid "Mono Input 7"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/Model12-HiFi.conf:177
+msgid "Mono Input 8"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/Model12-HiFi.conf:193
+msgid "Mono Input 9"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR22C-HiFi.conf:26
+#: ucm2/USB-Audio/Steinberg/UR24C-HiFi.conf:65
+msgid "Mono Line (input 1)"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR22C-HiFi.conf:42
+#: ucm2/USB-Audio/Steinberg/UR24C-HiFi.conf:81
+msgid "Mono Line (input 2)"
+msgstr ""
+
+#: ucm2/codecs/es8316/MonoSpeaker.conf:2
+#: ucm2/codecs/nau8824/MonoSpeaker.conf:2
+#: ucm2/codecs/rt5640/MonoSpeaker.conf:2
+#: ucm2/codecs/rt5651/MonoSpeaker.conf:2
+#: ucm2/codecs/rt5672/MonoSpeaker.conf:2
+msgid "Mono Speaker"
+msgstr ""
+
+#: ucm2/USB-Audio/GoXLR/GoXLR-HiFi.conf:89
+#: ucm2/USB-Audio/RODE/RODECaster-Duo-Multitrack-Playback.conf:74
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Playback.conf:74
+#: ucm2/USB-Audio/Roland/BridgeCastXV2-Hifi.conf:83
+msgid "Music"
+msgstr ""
+
+#: ucm2/USB-Audio/Roland/BridgeCast-Hifi.conf:75
+#: ucm2/USB-Audio/Roland/BridgeCastV2-Hifi.conf:81
+msgid "Music L/R"
+msgstr ""
+
+#: ucm2/USB-Audio/BOSS/Katana-HiFi.conf:31
+msgid "Music Playback"
+msgstr ""
+
+#: ucm2/Tegra/alc5632/alc5632.conf:38
+#: ucm2/conf.d/tegra/Compal PAZ00.conf:38
+#: ucm2/module/snd_soc_tegra_alc5632.conf:38
+msgid "Music playback"
+msgstr ""
+
+#: ucm2/Tegra/max98090/max98090.conf:2
+#: ucm2/conf.d/tegra/GoogleNyanBig.conf:2
+#: ucm2/conf.d/tegra/GoogleNyanBlaze.conf:2
+#: ucm2/module/snd_soc_tegra_max98090.conf:2
+msgid "Nyan internal card"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:380
+msgid "Optical 1-2"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:398
+msgid "Optical 3-4"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:416
+msgid "Optical 5-6"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:434
+msgid "Optical 7-8"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:426
+msgid "Optical A In (TOSLink)"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:219
+msgid "Optical Out A (TOSLink)"
+msgstr ""
+
+#: ucm2/USB-Audio/Audient/Audient-iD14-HiFi-0002.conf:47
+msgid "Output 1/2"
+msgstr ""
+
+#: ucm2/USB-Audio/Audient/Audient-iD14-HiFi-0002.conf:66
+msgid "Output 3/4"
+msgstr ""
+
+#: ucm2/Tegra/alc5632/alc5632.conf:3
+#: ucm2/conf.d/tegra/Compal PAZ00.conf:3
+#: ucm2/module/snd_soc_tegra_alc5632.conf:3
+msgid "PAZ00 alc5632"
+msgstr ""
+
+#: ucm2/MediaTek/mt8366-evk/HiFi.conf:110
+#: ucm2/MediaTek/mt8370-evk/HiFi.conf:146
+#: ucm2/MediaTek/mt8390-evk/HiFi.conf:146
+#: ucm2/MediaTek/mt8391-evk/HiFi.conf:136
+#: ucm2/MediaTek/mt8395-evk/HiFi.conf:164
+msgid "PCM input"
+msgstr ""
+
+#: ucm2/MediaTek/mt8366-evk/HiFi.conf:136
+#: ucm2/MediaTek/mt8370-evk/HiFi.conf:156
+#: ucm2/MediaTek/mt8390-evk/HiFi.conf:156
+#: ucm2/MediaTek/mt8391-evk/HiFi.conf:146
+#: ucm2/MediaTek/mt8395-evk/HiFi.conf:174
+msgid "PCM output"
+msgstr ""
+
+#: ucm2/MediaTek/mt8195_demo/HiFi.conf:110
+msgid "PDM microphones"
+msgstr ""
+
+#: ucm2/OMAP/abe-twl6040/Pandaboard/Pandaboard.conf:15
+#: ucm2/OMAP/abe-twl6040/SDP4430/SDP4430.conf:15
+msgid "Play HiFi quality Music in Low Power Mode"
+msgstr ""
+
+#: ucm2/Intel/kblrt5660/kblrt5660.conf:10
+#: ucm2/conf.d/kblrt5660/kblrt5660.conf:10
+msgid "Play on Hdmi/DP 1"
+msgstr ""
+
+#: ucm2/Intel/kblrt5660/kblrt5660.conf:15
+#: ucm2/conf.d/kblrt5660/kblrt5660.conf:15
+msgid "Play on Hdmi/DP 2"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Vocaster-One-HiFi.conf:73
+#: ucm2/USB-Audio/Focusrite/Vocaster-Two-HiFi.conf:81
+msgid "Playback"
+msgstr ""
+
+#: ucm2/USB-Audio/Presonus/Revelator-IO-44-HiFi.conf:53
+msgid "Playback L/R"
+msgstr ""
+
+#: ucm2/OMAP/abe-twl6040/Pandaboard/Pandaboard.conf:20
+#: ucm2/OMAP/abe-twl6040/SDP4430/SDP4430.conf:20
+msgid "Playback Voice quality"
+msgstr ""
+
+#: ucm2/OMAP/abe-twl6040/Pandaboard/Pandaboard.conf:25
+msgid "Playback Voice quality in Low Power Mode"
+msgstr ""
+
+#: ucm2/OMAP/abe-twl6040/SDP4430/SDP4430.conf:25
+msgid "Playback Voice quality in Low Power Mode."
+msgstr ""
+
+#: ucm2/Tegra/alc5632/alc5632.conf:43
+#: ucm2/conf.d/tegra/Compal PAZ00.conf:43
+#: ucm2/module/snd_soc_tegra_alc5632.conf:43
+msgid "Playback and capture"
+msgstr ""
+
+#: ucm2/USB-Audio/Presonus/Revelator-IO-44.conf:1
+msgid "Presonus Revelator IO 44"
+msgstr ""
+
+#: ucm2/Qualcomm/apq8016-sbc/HiFi.conf:102
+msgid "Primary Microphone"
+msgstr ""
+
+#: ucm2/USB-Audio/BOSS/Katana-HiFi.conf:67
+msgid "Processed Signal"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Duo.conf:16
+#: ucm2/USB-Audio/RODE/RODECaster-Duo.conf:59
+#: ucm2/USB-Audio/RODE/RODECaster-Duo.conf:76
+#: ucm2/USB-Audio/RODE/RODECaster-Duo.conf:106
+#: ucm2/USB-Audio/RODE/RODECaster-Duo.conf:136
+msgid "RODECaster Duo"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Duo.conf:6
+msgid "RODECaster Duo USB"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II.conf:17
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II.conf:60
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II.conf:77
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II.conf:94
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II.conf:124
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II.conf:154
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II.conf:184
+msgid "RODECaster Pro II"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II.conf:7
+msgid "RODECaster Pro II USB"
+msgstr ""
+
+#: ucm2/USB-Audio/Rane/SL-1.conf:1
+msgid "Rane SL-1"
+msgstr ""
+
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:157
+msgid "Rear Input"
+msgstr ""
+
+#: ucm2/HDA/DualCodecs/HiFi.conf:114
+msgid "Rear Line In"
+msgstr ""
+
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:219
+msgid "Rear Line Input"
+msgstr ""
+
+#: ucm2/AMD/acp3x-alc5682-max98357/HiFi.conf:87
+#: ucm2/HDA/DualCodecs/HiFi.conf:134
+#: ucm2/MediaTek/mt8196-sof/nau8825-nau8318/HiFi.conf:44
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:125
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:215
+msgid "Rear Microphone"
+msgstr ""
+
+#: ucm2/HDA/HiFi-mic.conf:241
+msgid "Rear Stereo Microphone"
+msgstr ""
+
+#: ucm2/OMAP/abe-twl6040/Pandaboard/Pandaboard.conf:5
+#: ucm2/OMAP/abe-twl6040/SDP4430/SDP4430.conf:5
+msgid "Record"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/Flow8-Recording.conf:4
+msgid "Recording Mode (4 chan output, 10 chan input)"
+msgstr ""
+
+#: ucm2/USB-Audio/AllenAndHeath/Zedi10.conf:4
+msgid "Recording Mode (4 chan output, 4 chan input)"
+msgstr ""
+
+#: ucm2/Rockchip/rk3399-gru-sound/rk3399-gru-sound.conf:3
+#: ucm2/conf.d/rk3399-gru-soun/rk3399-gru-soun.conf:3
+#: ucm2/module/snd_soc_rk3399_gru_sound.conf:3
+msgid "Rockchip Gru card"
+msgstr ""
+
+#: ucm2/Rockchip/max98090/max98090.conf:3
+#: ucm2/conf.d/VEYRON-I2S/VEYRON-I2S.conf:3
+#: ucm2/module/snd_soc_rockchip_max98090.conf:3
+msgid "Rockchip Veyron card"
+msgstr ""
+
+#: ucm2/USB-Audio/Roland/BridgeCast.conf:1
+msgid "Roland BridgeCast Hifi-Mode"
+msgstr ""
+
+#: ucm2/USB-Audio/Roland/BridgeCastV2.conf:1
+msgid "Roland BridgeCast V2 Hifi-Mode"
+msgstr ""
+
+#: ucm2/USB-Audio/Roland/BridgeCastXV2.conf:1
+msgid "Roland BridgeCast XV2 Hifi-Mode"
+msgstr ""
+
+#: ucm2/USB-Audio/Roland/Quad-Capture.conf:1
+msgid "Roland Quad-Capture"
+msgstr ""
+
+#: ucm2/USB-Audio/Roland/Quad-Capture.conf:4
+msgid "Roland Quand-Capture"
+msgstr ""
+
+#: ucm2/USB-Audio/RME/Fireface-UCX-HiFi.conf:502
+msgid "S/PDIF Coax Input"
+msgstr ""
+
+#: ucm2/USB-Audio/RME/Fireface-UCX-HiFi.conf:458
+msgid "S/PDIF Coax Output"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:400
+msgid "S/PDIF In (RCA)"
+msgstr ""
+
+#: ucm2/USB-Audio/Creative/SoundBlaster-G8-HiFi.conf:56
+msgid "S/PDIF Input"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20-HiFi.conf:488
+msgid "S/PDIF Input 1"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20-HiFi.conf:505
+msgid "S/PDIF Input 2"
+msgstr ""
+
+#: ucm2/USB-Audio/RME/Fireface-UCX-HiFi.conf:521
+msgid "S/PDIF Optical Input"
+msgstr ""
+
+#: ucm2/USB-Audio/RME/Fireface-UCX-HiFi.conf:477
+#: ucm2/USB-Audio/RME/Fireface-UCX-II-HiFi.conf:491
+msgid "S/PDIF Optical Output"
+msgstr ""
+
+#: ucm2/USB-Audio/Gigabyte/Aorus-Master-Main-Audio-HiFi.conf:25
+#: ucm2/USB-Audio/Realtek/ALC1220-VB-Desktop-HiFi.conf:40
+msgid "S/PDIF Out"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/D828-HiFi.conf:194
+msgid "S/PDIF Out (RCA)"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-18i20-HiFi.conf:434
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:47
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:104
+msgid "S/PDIF Output"
+msgstr ""
+
+#: ucm2/Qualcomm/sc7180/adau7002-max98357a/sc7180-adau7002-max98357a.conf:1
+#: ucm2/conf.d/SC7180/sc7180-adau7002-max98357a.conf:1
+msgid "SC7180 ADAU7002 MAX98357A single microphone sound card"
+msgstr ""
+
+#: ucm2/Qualcomm/sc7180/rt5682-max98357a/sc7180-rt5682-max98357a-1mic.conf:1
+#: ucm2/conf.d/SC7180/sc7180-rt5682-max98357a-1mic.conf:1
+msgid "SC7180 RT5682 MAX98357A single microphone sound card"
+msgstr ""
+
+#: ucm2/OMAP/abe-twl6040/SDP4430/FMAnalog.conf:21
+#: ucm2/OMAP/abe-twl6040/SDP4430/HiFi.conf:39
+#: ucm2/OMAP/abe-twl6040/SDP4430/HiFiLP.conf:27
+#: ucm2/OMAP/abe-twl6040/SDP4430/Record.conf:27
+#: ucm2/OMAP/abe-twl6040/SDP4430/Voice.conf:27
+#: ucm2/OMAP/abe-twl6040/SDP4430/VoiceCall.conf:40
+msgid "SDP4430 3.5mm Headset"
+msgstr ""
+
+#: ucm2/USB-Audio/Roland/BridgeCast-Hifi.conf:149
+#: ucm2/USB-Audio/Roland/BridgeCastV2-Hifi.conf:155
+msgid "SFX"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture.conf:169
+msgid "SMART Pads"
+msgstr ""
+
+#: ucm2/MediaTek/mt8365-evk/sof/SOF.conf:61
+msgid "SOF Analog microphone"
+msgstr ""
+
+#: ucm2/MediaTek/mt8365-evk/sof/SOF.conf:80
+msgid "SOF Digital microphone"
+msgstr ""
+
+#: ucm2/MediaTek/mt8365-evk/sof/SOF.conf:42
+msgid "SOF Earphone microphone"
+msgstr ""
+
+#: ucm2/MediaTek/mt8365-evk/sof/SOF.conf:22
+msgid "SOF Earphone speaker"
+msgstr ""
+
+#: ucm2/MediaTek/mt8365-evk/sof/SOF.conf:2
+msgid "SOF Lineout speaker"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:362
+msgid "SPDIF 1-2"
+msgstr ""
+
+#: ucm2/USB-Audio/Digidesign/Digidesign-Mbox-3-HiFi.conf:111
+msgid "SPDIF In"
+msgstr ""
+
+#: ucm2/USB-Audio/Digidesign/Digidesign-Mbox-3-HiFi.conf:62
+msgid "SPDIF Out"
+msgstr ""
+
+#: ucm2/USB-Audio/GoXLR/GoXLR-HiFi.conf:125
+msgid "Sample"
+msgstr ""
+
+#: ucm2/USB-Audio/GoXLR/GoXLR-HiFi.conf:179
+msgid "Sampler"
+msgstr ""
+
+#: ucm2/HDA/HiFi-analog.conf:227
+msgid "Second Line Output"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Duo.conf:139
+#: ucm2/USB-Audio/RODE/RODECaster-Duo.conf:146
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II.conf:187
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II.conf:194
+msgid "Secondary"
+msgstr ""
+
+#: ucm2/Qualcomm/apq8016-sbc/HiFi.conf:122
+msgid "Secondary Microphone"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Vocaster-One-HiFi.conf:109
+#: ucm2/USB-Audio/Focusrite/Vocaster-Two-HiFi.conf:117
+msgid "Show Mix"
+msgstr ""
+
+#: ucm2/USB-Audio/SolidStateLabs/SSL2.conf:1
+msgid "Solid State Labs SSL 2"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Scarlett-2i.conf:21
+msgid "Solo"
+msgstr ""
+
+#: ucm2/USB-Audio/Sony/DualSense-PS5.conf:1
+msgid "Sony Corp. DualSense wireless controller (PS5)"
+msgstr ""
+
+#: ucm2/USB-Audio/Sony/Inzone-H9-H7.conf:1
+msgid "Sony Corp. INZONE H9 / INZONE H7"
+msgstr ""
+
+#: ucm2/sof-soundwire/rt712.conf:176
+#: ucm2/sof-soundwire/rt713.conf:88
+#: ucm2/sof-soundwire/rt766.conf:93
+msgid "SoundWire Microphones"
+msgstr ""
+
+#: ucm2/sof-soundwire/rt712.conf:146
+#: ucm2/sof-soundwire/rt713.conf:59
+#: ucm2/sof-soundwire/rt715-sdca.conf:4
+#: ucm2/sof-soundwire/rt715.conf:13
+#: ucm2/sof-soundwire/rt721.conf:42
+#: ucm2/sof-soundwire/rt722.conf:11
+msgid "SoundWire microphones"
+msgstr ""
+
+#: ucm2/AMD/acp-da7219-rt5682-max98357/HiFi.conf:2
+#: ucm2/AMD/acp3x-alc5682-alc1015/HiFi.conf:29
+#: ucm2/AMD/acp3x-alc5682-max98357/HiFi.conf:33
+#: ucm2/AMD/acp5x/HiFi.conf:54
+#: ucm2/HDA/DualCodecs/HiFi.conf:35
+#: ucm2/HDA/HiFi-spk.conf:4
+#: ucm2/Intel/broxton-rt298/HiFi.conf:16
+#: ucm2/Intel/chtrt5645/HiFi.conf:72
+#: ucm2/Intel/chtrt5650/HiFi.conf:33
+#: ucm2/Intel/hda-dsp/HiFi.conf:40
+#: ucm2/Intel/skylake-rt286/HiFi.conf:37
+#: ucm2/Intel/sof-ehl-rt5660/HiFi.conf:9
+#: ucm2/Intel/sof-glkda7219max/HiFi.conf:8
+#: ucm2/MediaTek/mt8183/mt8183_da7219_rt1015p/HiFi.conf:2
+#: ucm2/MediaTek/mt8183/mt8183_mt6358_ts3a227_max98357/HiFi.conf:2
+#: ucm2/MediaTek/mt8192/mt6359-rt1015p-rt5682/HiFi.conf:12
+#: ucm2/MediaTek/mt8195-sof/mt6359-rt1019-rt5682/HiFi.conf:12
+#: ucm2/MediaTek/mt8196-sof/nau8825-nau8318/HiFi.conf:8
+#: ucm2/MediaTek/mtk-rt5650/HiFi.conf:13
+#: ucm2/NXP/iMX8/Librem_5/HiFi.conf:42
+#: ucm2/Qualcomm/sc7180/rt5682-max98357a/HiFi.conf:10
+#: ucm2/Rockchip/es8316/HiFi.conf:6
+#: ucm2/Rockchip/max98090/HiFi.conf:45
+#: ucm2/Rockchip/rk3399-gru-sound/HiFi.conf:34
+#: ucm2/Tegra/max98089/lge-x3-HiFi.conf:4
+#: ucm2/Tegra/max98089/lge-x3-VoiceCall.conf:4
+#: ucm2/Tegra/rt5631/Asus-Transformer-HiFi.conf:4
+#: ucm2/Tegra/wm8903/Asus-Transformer-HiFi.conf:4
+#: ucm2/USB-Audio/Audient/Audient-iD4-HiFi-0009.conf:31
+#: ucm2/USB-Audio/Lenovo/ThinkStation-P620-Main-HiFi.conf:23
+#: ucm2/USB-Audio/Lenovo/ThinkStation-P620-Rear-HiFi.conf:24
+#: ucm2/codecs/max98090/Speaker.conf:2
+#: ucm2/codecs/nau8824/Speaker.conf:2
+#: ucm2/sof-soundwire/cs35l56-bridge.conf:17
+#: ucm2/sof-soundwire/cs35l56.conf:4
+#: ucm2/sof-soundwire/cs42l43-spk.conf:4
+#: ucm2/sof-soundwire/es9356.conf:18
+#: ucm2/sof-soundwire/rt1308.conf:29
+#: ucm2/sof-soundwire/rt1316.conf:48
+#: ucm2/sof-soundwire/rt1318.conf:27
+#: ucm2/sof-soundwire/rt1320.conf:29
+#: ucm2/sof-soundwire/rt700.conf:26
+#: ucm2/sof-soundwire/rt712.conf:51
+#: ucm2/sof-soundwire/rt721.conf:80
+#: ucm2/sof-soundwire/rt722.conf:40
+#: ucm2/sof-soundwire/rt766.conf:11
+#: ucm2/sof-soundwire/tac5572.conf:12
+#: ucm2/sof-soundwire/tas2783.conf:4
+msgid "Speaker"
+msgstr ""
+
+#: ucm2/Qualcomm/apq8016-sbc/HiFi.conf:5
+#: ucm2/Qualcomm/glymur/HiFi.conf:20
+#: ucm2/Qualcomm/glymur/Slim7x-HiFi.conf:20
+#: ucm2/Qualcomm/glymur/ZenbookA14-HiFi.conf:18
+#: ucm2/Qualcomm/glymur/ZenbookA16-HiFi.conf:20
+#: ucm2/Qualcomm/kaanapali/MTP/HiFi.conf:18
+#: ucm2/Qualcomm/qcm6490/QCM6490-IDP/HiFi.conf:16
+#: ucm2/Qualcomm/qcs6490/QCS6490-RB3Gen2/HiFi.conf:14
+#: ucm2/Qualcomm/qcs8300/monaco-evk/HiFi.conf:12
+#: ucm2/Qualcomm/sa8775p/lemans-evk/HiFi.conf:12
+#: ucm2/Qualcomm/sc8280xp/HiFi.conf:20
+#: ucm2/Qualcomm/sdm845/HiFi-MM1.conf:32
+#: ucm2/Qualcomm/sdm845/HiFi.conf:28
+#: ucm2/Qualcomm/shikra/shikra-cqm-evk/HiFi.conf:22
+#: ucm2/Qualcomm/shikra/shikra-cqs-evk/HiFi.conf:24
+#: ucm2/Qualcomm/sm8250/HiFi.conf:24
+#: ucm2/Qualcomm/sm8550/HDK/HiFi.conf:16
+#: ucm2/Qualcomm/sm8650/MTP/HiFi.conf:14
+#: ucm2/Qualcomm/sm8650/QRD/HiFi.conf:17
+#: ucm2/Qualcomm/sm8750/MTP/HiFi.conf:18
+#: ucm2/Qualcomm/x1e80100/Elite-14-HiFi.conf:24
+#: ucm2/Qualcomm/x1e80100/HiFi.conf:25
+#: ucm2/Qualcomm/x1e80100/Latitude7455-HiFi.conf:22
+#: ucm2/Qualcomm/x1e80100/Slim7x-HiFi.conf:20
+#: ucm2/Qualcomm/x1e80100/Surface11-HiFi.conf:21
+#: ucm2/Qualcomm/x1e80100/Surface12in-HiFi.conf:19
+#: ucm2/Qualcomm/x1e80100/T14s-HiFi.conf:24
+#: ucm2/Qualcomm/x1e80100/Xps9345-HiFi.conf:20
+msgid "Speaker playback"
+msgstr ""
+
+#: ucm2/AMD/acp3x-es83xx/HiFi.conf:24
+#: ucm2/Intel/avs/avs_max98357a/avs_max98357a-HiFi.conf:2
+#: ucm2/Intel/avs/avs_max98373/Google-Atlas-1.0-HiFi.conf:2
+#: ucm2/Intel/avs/avs_max98927/Google-Eve-1.0-HiFi.conf:2
+#: ucm2/Intel/avs/avs_max98927/HP-Soraka-1.0-HiFi.conf:2
+#: ucm2/Intel/avs/avs_ssm4567/Hewlett_Packard-Chell-1.0-HiFi.conf:2
+#: ucm2/Intel/bdw-rt5677/HiFi.conf:88
+#: ucm2/Intel/broadwell-rt286/HiFi.conf:4
+#: ucm2/Intel/sof-essx8336/HiFi.conf:72
+#: ucm2/Qualcomm/sc7180/adau7002-max98357a/HiFi.conf:4
+#: ucm2/Tegra/wm8903/Acer-A500-HiFi.conf:37
+#: ucm2/USB-Audio/Gigabyte/Aorus-Master-Main-Audio-HiFi.conf:4
+#: ucm2/USB-Audio/Realtek/ALC1220-VB-Desktop-HiFi.conf:19
+#: ucm2/USB-Audio/Realtek/ALC4080-HiFi.conf:246
+#: ucm2/codecs/cx2072x/Speaker.conf:2
+#: ucm2/codecs/es8316/Speaker.conf:2
+#: ucm2/codecs/rt5640/Speaker.conf:2
+#: ucm2/codecs/rt5651/Speaker.conf:2
+#: ucm2/codecs/wm5102/HPOut2-Speaker.conf:2
+#: ucm2/codecs/wm5102/Speaker.conf:2
+msgid "Speakers"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR22C.conf:1
+msgid "Steinberg UR22C USB-Audio"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR22mkII.conf:1
+msgid "Steinberg UR22mkII USB-Audio"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR24C.conf:1
+msgid "Steinberg UR24C USB-Audio"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44.conf:1
+msgid "Steinberg UR44 USB-Audio"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44C.conf:1
+msgid "Steinberg UR44C USB-Audio"
+msgstr ""
+
+#: ucm2/USB-Audio/Digidesign/Digidesign-Mbox-3.conf:4
+msgid "Stereo Duplex"
+msgstr ""
+
+#: ucm2/USB-Audio/Arturia/Minifuse-12-HiFi.conf:128
+#: ucm2/USB-Audio/Arturia/Minifuse-4-HiFi.conf:119
+msgid "Stereo Input 1+2 L/R"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/Model12-HiFi.conf:225
+msgid "Stereo Input 1/2"
+msgstr ""
+
+#: ucm2/USB-Audio/Arturia/Minifuse-4-HiFi.conf:137
+msgid "Stereo Input 3+4 L/R"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/Model12-HiFi.conf:248
+msgid "Stereo Input 3/4"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/Model12-HiFi.conf:271
+msgid "Stereo Input 5/6"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/Model12-HiFi.conf:294
+msgid "Stereo Input 7/8"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/Model12-HiFi.conf:317
+msgid "Stereo Input 9/10"
+msgstr ""
+
+#: ucm2/USB-Audio/SolidStateLabs/SSL2-HiFi.conf:76
+msgid "Stereo Line"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR22C-HiFi.conf:17
+msgid "Stereo Line (output)"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR24C-HiFi.conf:29
+msgid "Stereo Line (outputs 1 and 2)"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR24C-HiFi.conf:47
+msgid "Stereo Line (outputs 3 and 4)"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/M4-HiFi.conf:165
+#: ucm2/USB-Audio/MOTU/M6-HiFi.conf:224
+msgid "Stereo Line In L+R"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/M2-HiFi.conf:67
+#: ucm2/USB-Audio/MOTU/M4-HiFi.conf:142
+#: ucm2/USB-Audio/MOTU/M6-HiFi.conf:178
+msgid "Stereo Mic In 1L+2R"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/M6-HiFi.conf:201
+msgid "Stereo Mic In 3L+4R"
+msgstr ""
+
+#: ucm2/HDA/HiFi-mic.conf:234
+#: ucm2/HDA/HiFi-mic.conf:278
+#: ucm2/HDA/HiFi-mic.conf:315
+msgid "Stereo Microphone"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/Model12-HiFi.conf:340
+msgid "Stereo Mix"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR22mkII-HiFi.conf:17
+msgid "Stereo Output"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/Model12-HiFi.conf:358
+msgid "Stereo Output 1/2"
+msgstr ""
+
+#: ucm2/USB-Audio/M-Audio/Fast-Track-Ultra-HiFi.conf:257
+msgid "Stereo Output 1/2 (Main - Headphones 1)"
+msgstr ""
+
+#: ucm2/USB-Audio/Arturia/Minifuse-4-HiFi.conf:71
+#: ucm2/USB-Audio/TASCAM/Model12-HiFi.conf:376
+msgid "Stereo Output 3/4"
+msgstr ""
+
+#: ucm2/USB-Audio/M-Audio/Fast-Track-Ultra-HiFi.conf:276
+msgid "Stereo Output 3/4 (Headphones 2)"
+msgstr ""
+
+#: ucm2/USB-Audio/M-Audio/Fast-Track-Ultra-HiFi.conf:295
+#: ucm2/USB-Audio/TASCAM/Model12-HiFi.conf:394
+msgid "Stereo Output 5/6"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/Model12-HiFi.conf:412
+msgid "Stereo Output 7/8"
+msgstr ""
+
+#: ucm2/USB-Audio/M-Audio/Fast-Track-Ultra-HiFi.conf:314
+msgid "Stereo Output 7/8 (S/PDIF)"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/Model12-HiFi.conf:430
+msgid "Stereo Output 9/10"
+msgstr ""
+
+#: ucm2/codecs/rt5672/Speaker.conf:2
+msgid "Stereo Speakers"
+msgstr ""
+
+#: ucm2/USB-Audio/Roland/BridgeCastXV2-Hifi.conf:121
+msgid "Stream Mix"
+msgstr ""
+
+#: ucm2/USB-Audio/GoXLR/GoXLR-HiFi.conf:143
+msgid "Stream Mix 1"
+msgstr ""
+
+#: ucm2/USB-Audio/GoXLR/GoXLR-HiFi.conf:203
+msgid "Stream Mix 2"
+msgstr ""
+
+#: ucm2/USB-Audio/Presonus/Revelator-IO-44-HiFi.conf:163
+msgid "Stream Mix A L/R"
+msgstr ""
+
+#: ucm2/USB-Audio/Presonus/Revelator-IO-44-HiFi.conf:182
+msgid "Stream Mix B L/R"
+msgstr ""
+
+#: ucm2/USB-Audio/Roland/BridgeCast-Hifi.conf:113
+#: ucm2/USB-Audio/Roland/BridgeCastV2-Hifi.conf:119
+msgid "StreamMix"
+msgstr ""
+
+#: ucm2/USB-Audio/Steinberg/UR44C-HiFi.conf:257
+msgid "Streaming"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/Flow8-Streaming.conf:4
+msgid "Streaming Mode (4 chan output, 2 chan input)"
+msgstr ""
+
+#: ucm2/USB-Audio/Roland/BridgeCastXV2-Hifi.conf:157
+msgid "Sub Mix"
+msgstr ""
+
+#: ucm2/USB-Audio/GoXLR/GoXLR-HiFi.conf:53
+#: ucm2/USB-Audio/RODE/RODECaster-Duo-Multitrack-Playback.conf:27
+#: ucm2/USB-Audio/RODE/RODECaster-Duo.conf:19
+#: ucm2/USB-Audio/RODE/RODECaster-Duo.conf:110
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture.conf:188
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Playback.conf:27
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II.conf:20
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II.conf:128
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II.conf:158
+#: ucm2/USB-Audio/Roland/BridgeCastXV2-Hifi.conf:102
+msgid "System"
+msgstr ""
+
+#: ucm2/USB-Audio/Roland/BridgeCast-Hifi.conf:94
+#: ucm2/USB-Audio/Roland/BridgeCastV2-Hifi.conf:100
+msgid "System L/R"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/Model12.conf:1
+msgid "TASCAM Model 12"
+msgstr ""
+
+#: ucm2/USB-Audio/TASCAM/US2x2HR.conf:1
+msgid "TASCAM US-2x2HR"
+msgstr ""
+
+#: ucm2/Qualcomm/sm8550/HDK/HiFi.conf:49
+msgid "Top Microphone"
+msgstr ""
+
+#: ucm2/USB-Audio/NativeInstruments/Traktor-Kontrol-Z1.conf:1
+msgid "Traktor Kontrol Z1"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture.conf:150
+msgid "USB 2"
+msgstr ""
+
+#: ucm2/USB-Audio/AllenAndHeath/Zedi10-Hifi.conf:43
+msgid "USB IN 1-2"
+msgstr ""
+
+#: ucm2/USB-Audio/AllenAndHeath/Zedi10-Hifi.conf:62
+msgid "USB IN 3-4"
+msgstr ""
+
+#: ucm2/USB-Audio/AllenAndHeath/Zedi10-Hifi.conf:161
+msgid "USB OUT 1-2"
+msgstr ""
+
+#: ucm2/USB-Audio/AllenAndHeath/Zedi10-Hifi.conf:179
+msgid "USB OUT 3-4"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:55
+msgid "USB Out Line 3-4"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:73
+msgid "USB Out Line 5-6"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:91
+msgid "USB Out Line 7-8"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:109
+msgid "USB Out Line 9-10"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:37
+msgid "USB Out Main 1-2"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:163
+msgid "USB Out Optical 1-2"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:181
+msgid "USB Out Optical 3-4"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:199
+msgid "USB Out Optical 5-6"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:217
+msgid "USB Out Optical 7-8"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:127
+msgid "USB Out Phones 1-2"
+msgstr ""
+
+#: ucm2/USB-Audio/MOTU/UltraLite-mk5-HiFi.conf:145
+msgid "USB Out SPDIF 1-2"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/Flow8-Recording-Hifi.conf:55
+#: ucm2/USB-Audio/Behringer/Flow8-Streaming-Hifi.conf:29
+msgid "USB-12 L/R"
+msgstr ""
+
+#: ucm2/USB-Audio/Behringer/Flow8-Recording-Hifi.conf:74
+#: ucm2/USB-Audio/Behringer/Flow8-Streaming-Hifi.conf:48
+msgid "USB-34 L/R"
+msgstr ""
+
+#: ucm2/USB-Audio/Dell/WD15-Dock.conf:2
+msgid "USB-audio on Dell WD15 docking station"
+msgstr ""
+
+#: ucm2/USB-Audio/Lenovo/ThinkStation-P620-Main.conf:1
+msgid "USB-audio on Lenovo ThinkStation P620 Main Audio"
+msgstr ""
+
+#: ucm2/USB-Audio/Lenovo/ThinkStation-P620-Rear.conf:1
+msgid "USB-audio on Lenovo ThinkStation P620 Rear Audio"
+msgstr ""
+
+#: ucm2/USB-Audio/Realtek/ALC1220-VB-Desktop.conf:1
+msgid "USB-audio on Realtek ALC1220-VB desktop"
+msgstr ""
+
+#: ucm2/USB-Audio/Realtek/ALC4080.conf:1
+msgid "USB-audio on Realtek ALC4080"
+msgstr ""
+
+#: ucm2/USB-Audio/Dell/Desktop-Front.conf:2
+msgid "USB-audio on the front of Dell Desktop"
+msgstr ""
+
+#: ucm2/USB-Audio/Dell/Desktop-Rear.conf:2
+msgid "USB-audio on the rear of Dell Desktop"
+msgstr ""
+
+#: ucm2/Qualcomm/qcs8300/arduino-monza/HiFi.conf:139
+#: ucm2/Qualcomm/x1e80100/Elite-14-HiFi.conf:94
+#: ucm2/Qualcomm/x1e80100/HiFi.conf:61
+#: ucm2/Qualcomm/x1e80100/IdeaCentre-HiFi.conf:60
+#: ucm2/Qualcomm/x1e80100/Surface11-HiFi.conf:56
+#: ucm2/Qualcomm/x1e80100/T14s-HiFi.conf:106
+msgid "USB/DisplayPort 0 playback"
+msgstr ""
+
+#: ucm2/Qualcomm/x1e80100/HiFi.conf:79
+#: ucm2/Qualcomm/x1e80100/IdeaCentre-HiFi.conf:85
+#: ucm2/Qualcomm/x1e80100/Surface11-HiFi.conf:79
+#: ucm2/Qualcomm/x1e80100/T14s-HiFi.conf:133
+msgid "USB/DisplayPort 1 playback"
+msgstr ""
+
+#: ucm2/Qualcomm/x1e80100/HiFi.conf:97
+msgid "USB/DisplayPort 2 playback"
+msgstr ""
+
+#: ucm2/USB-Audio/UniversalAudio/Volt2.conf:1
+msgid "Universal Audio Volt 2"
+msgstr ""
+
+#: ucm2/AMD/acp5x/acp5x.conf:3
+#: ucm2/conf.d/acp5x/Valve-Jupiter-1.conf:3
+msgid "Vangogh internal card"
+msgstr ""
+
+#: ucm2/USB-Audio/Focusrite/Vocaster-One-HiFi.conf:55
+#: ucm2/USB-Audio/Focusrite/Vocaster-One-HiFi.conf:91
+#: ucm2/USB-Audio/Focusrite/Vocaster-Two-HiFi.conf:63
+#: ucm2/USB-Audio/Focusrite/Vocaster-Two-HiFi.conf:99
+msgid "Video Call"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Duo-Multitrack-Playback.conf:93
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Playback.conf:93
+msgid "Virtual A"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Duo-Multitrack-Playback.conf:112
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Playback.conf:112
+msgid "Virtual B"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Duo-Multitrack-Capture.conf:146
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture-Dynamic.conf:184
+msgid "Virtual Fader 1"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Duo-Multitrack-Capture.conf:165
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture-Dynamic.conf:203
+msgid "Virtual Fader 2"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Duo-Multitrack-Capture.conf:184
+#: ucm2/USB-Audio/RODE/RODECaster-Pro-II-Multitrack-Capture-Dynamic.conf:222
+msgid "Virtual Fader 3"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Duo-Multitrack-Capture.conf:203
+msgid "Virtual Fader 4"
+msgstr ""
+
+#: ucm2/USB-Audio/RODE/RODECaster-Duo-Multitrack-Capture.conf:222
+msgid "Virtual Fader 5"
+msgstr ""
+
+#: ucm2/USB-Audio/Presonus/Revelator-IO-44-HiFi.conf:72
+msgid "Virtual Output A L/R"
+msgstr ""
+
+#: ucm2/USB-Audio/Presonus/Revelator-IO-44-HiFi.conf:91
+msgid "Virtual Output B L/R"
+msgstr ""
+
+#: ucm2/USB-Audio/Audient/Audient-iD4-HiFi-0003.conf:26
+#: ucm2/USB-Audio/Audient/Audient-iD4-HiFi-0009.conf:67
+msgid "XLR Microphone"
+msgstr ""
+
+#: ucm2/Intel/chtnau8824/chtnau8824.conf:3
+#: ucm2/conf.d/chtnau8824/chtnau8824.conf:3
+msgid "chtnau8824 internal card"
+msgstr ""
+
+#: ucm2/Qualcomm/qcs6490/QCS6490-Thundercomm-RubikPi3/HiFi.conf:46
+msgid "headset Mic"
+msgstr ""
+
+#: ucm2/Qualcomm/qcs6490/QCS6490-RB3Gen2/HiFi.conf:30
+msgid "internal Mic"
+msgstr ""
