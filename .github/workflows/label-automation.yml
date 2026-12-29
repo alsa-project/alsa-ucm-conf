@@ -9,8 +9,6 @@ name: Label Automation
 on:
   issues:
     types: [labeled, unlabeled]
-  pull_request:
-    types: [labeled, unlabeled]
   pull_request_target:
     types: [labeled, unlabeled]
 
